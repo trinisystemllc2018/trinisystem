@@ -4,6 +4,8 @@ import { PrinterSimulator } from "@/components/features/PrinterSimulator";
 import { DeviceCompatChecker, OneClickHelpMode } from "@/components/features/CompatChecker";
 import { LiveStatusDashboard } from "@/components/features/LiveStatusDashboard";
 import { StickyCTA } from "@/components/ui/Button";
+import Link from "next/link";
+import { TOOL_PAGES, ALL_TOOL_SLUGS } from "@/lib/help";
 
 export const metadata: Metadata = {
   title: "Free Tech Tools — Printer Setup & Diagnostics",
@@ -32,6 +34,18 @@ export default function ToolsPage() {
           </div>
         </div>
       </div>
+
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 pb-10">
+        <h2 className="text-2xl font-black mb-4">New: GPS, Windows &amp; email tools</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {ALL_TOOL_SLUGS.map((s) => (
+            <Link key={s} href={`/tools/${s}`} className="rounded-2xl border border-gray-200 bg-white p-4 hover:border-blue-400">
+              <p className="font-black text-gray-900">{TOOL_PAGES[s].h1}</p>
+              <p className="text-sm text-gray-600 mt-1">{TOOL_PAGES[s].description}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {/* Tool: Smart Problem Finder */}
       <SmartProblemFinder />

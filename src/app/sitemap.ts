@@ -5,6 +5,7 @@ import { ALL_GMAIL_SLUGS } from "@/lib/gmail-data";
 import { ALL_FACEBOOK_SLUGS } from "@/lib/facebook-data";
 import { ALL_GARMIN_APPS_SLUGS } from "@/lib/garmin-apps-data";
 import { ALL_VACATION_GPS_SLUGS } from "@/lib/vacation-gps-data";
+import { ALL_HELP_SLUGS, ALL_TOOL_SLUGS } from "@/lib/help";
 
 const BASE = "https://trinisystem.vercel.app";
 const NOW = new Date();
@@ -140,8 +141,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
+  /* ── /help/[slug] + /tools/[slug] — query-targeted guides & free tools ── */
+  const help_pages: MetadataRoute.Sitemap = [
+    { url: `${BASE}/help`, lastModified: NOW, changeFrequency: "weekly" as const, priority: 0.9 },
+    ...ALL_HELP_SLUGS.map((slug) => ({ url: `${BASE}/help/${slug}`, lastModified: NOW, changeFrequency: "weekly" as const, priority: 0.9 })),
+    ...ALL_TOOL_SLUGS.map((slug) => ({ url: `${BASE}/tools/${slug}`, lastModified: NOW, changeFrequency: "monthly" as const, priority: 0.85 })),
+  ];
+
   return [
     ...static_pages,
+    ...help_pages,
     ...printer_pages,
     ...garmin_pages,
     ...garmin_seo_pages,

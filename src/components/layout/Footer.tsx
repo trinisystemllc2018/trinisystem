@@ -18,6 +18,7 @@ const footerSections = [
     title: "Garmin GPS Help",
     links: [
       { label: "Garmin GPS Help Hub",          href: "/garmin-gps-help" },
+      { label: "Quick Fixes & Free Tools",     href: "/help" },
       { label: "DriveSmart Update",            href: "/garmin/drivesmart-update" },
       { label: "Forerunner Update",            href: "/garmin/forerunner-update" },
       { label: "Fenix Update",                 href: "/garmin/fenix-update" },
