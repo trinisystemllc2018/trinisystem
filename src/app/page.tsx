@@ -61,7 +61,7 @@ const TICKER_ITEMS = [
 
 export default function Home() {
   return (
-    <>
+    <div className="home-root">
       {/* ══ HERO ════════════════════════════════════════════════════════
          Fully server-rendered. The H1 is the LCP element, ships in HTML. */}
       <section className="relative bg-hero bg-grid overflow-hidden flex flex-col" style={{ minHeight: "100dvh" }} aria-label="Hero">
@@ -217,6 +217,6 @@ export default function Home() {
 
       {/* Scroll reveal observer — runs at idle */}
       <ScrollRevealClient />
-    </>
+    </div>
   );
 }

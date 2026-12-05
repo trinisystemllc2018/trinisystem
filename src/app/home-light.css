@@ -1,0 +1,188 @@
+/* ════════════════════════════════════════════════════════════════════
+   HOME PAGE — LIGHT THEME ONLY
+   Everything here is scoped to  [data-theme="light"] .home-root  so the
+   dark theme is untouched. Part 1 fixes visibility (dark-baked inline
+   backgrounds + white text). Part 2 adds light-only graphics & motion.
+═══════════════════════════════════════════════════════════════════════ */
+
+/* Handy shorthand for the scope */
+/*  L = [data-theme="light"] .home-root  */
+
+/* ───────────── PART 1 — VISIBILITY ───────────── */
+
+/* 1a. Dark inline section backgrounds → soft light gradients (alternating rhythm).
+   Ken-Burns photo panels (.kb-frame) stay dark on purpose: they are image bands
+   with white text, so they now act as strong contrast bands between light sections. */
+[data-theme="light"] .home-root section[style*="background"]:not(.kb-frame),
+[data-theme="light"] .home-root [style*="#000 0%"],
+[data-theme="light"] .home-root div[style*="background:#0"] {
+  background:
+    radial-gradient(520px 260px at 0% 0%,   rgba(249,115,22,0.10), transparent 70%),
+    radial-gradient(520px 260px at 100% 100%, rgba(59,130,246,0.09), transparent 70%),
+    linear-gradient(180deg, #ffffff 0%, var(--bg) 100%) !important;
+  border-color: var(--border) !important;
+}
+[data-theme="light"] .home-root .cv-auto > section:nth-child(even):not(.kb-frame)[style*="background"] {
+  background:
+    radial-gradient(520px 260px at 100% 0%, rgba(139,92,246,0.10), transparent 70%),
+    radial-gradient(520px 260px at 0% 100%, rgba(16,185,129,0.09), transparent 70%),
+    linear-gradient(180deg, #fff8f1 0%, #f3f1f9 100%) !important;
+}
+
+/* 1b. White / translucent-white text → theme text colours (not inside dark photo bands or orange CTAs) */
+[data-theme="light"] .home-root .text-white:not(.kb-frame *):not([style*="#f97316"]):not([style*="#ef4444"]) { color: var(--text); }
+[data-theme="light"] .home-root :is(.text-white\/75,.text-white\/70,.text-white\/60,.text-white\/55,.text-white\/50):not(.kb-frame *) { color: var(--text-muted); }
+[data-theme="light"] .home-root :is(.text-white\/40,.text-white\/35,.text-white\/30):not(.kb-frame *) { color: var(--text-faint); }
+
+/* 1c. Pale oranges / greens / reds that vanish on white → deeper, AA-contrast shades */
+[data-theme="light"] .home-root :is(.text-orange-100\/80,.text-orange-200\/70,.text-orange-300,.text-orange-300\/80,.text-orange-400,.text-orange-400\/70):not(.kb-frame *) { color: #c2410c; }
+[data-theme="light"] .home-root .text-orange-500\/50:not(.kb-frame *) { color: #ea580c; }
+[data-theme="light"] .home-root :is(.text-emerald-300,.text-emerald-400):not(.kb-frame *) { color: #047857; }
+[data-theme="light"] .home-root .text-red-400:not(.kb-frame *) { color: #b91c1c; }
+[data-theme="light"] .home-root [style*="color:#fb923c"]:not(.kb-frame *):not(:hover) { color: #c2410c !important; }
+[data-theme="light"] .home-root [style*="color:#34d399"]:not(.kb-frame *) { color: #047857 !important; }
+[data-theme="light"] .home-root [style*="color:#fff"]:not(.kb-frame *):not([style*="gradient"]) { color: var(--text) !important; }
+[data-theme="light"] .home-root .border-white\/10,
+[data-theme="light"] .home-root .border-white\/5 { border-color: var(--border); }
+
+/* 1d. Glass / translucent-white cards → crisp white cards with soft depth */
+[data-theme="light"] .home-root [style*="rgba(255,255,255,0.0"]:not(.kb-frame *):not(a),
+[data-theme="light"] .home-root [style*="rgba(0,0,0,0.4)"]:not(.kb-frame *) {
+  background: linear-gradient(145deg, #ffffff 0%, #fbf8ff 100%) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: 0 1px 2px rgba(27,22,34,0.05), 0 12px 32px rgba(27,22,34,0.08) !important;
+}
+/* hero quick-fix chips (links with inline white-on-dark styling) */
+[data-theme="light"] .home-root a[style*="rgba(255,255,255,0.06)"]:not(:hover) {
+  background: #ffffff !important;
+  border: 1px solid rgba(249,115,22,0.30) !important;
+  color: #9a3412 !important;
+  box-shadow: 0 4px 14px rgba(249,115,22,0.10);
+}
+[data-theme="light"] .home-root a[style*="rgba(255,255,255,0.06)"]:hover {
+  background: #fff7ed !important; color: #c2410c !important;
+  box-shadow: 0 8px 22px rgba(249,115,22,0.22);
+}
+
+/* 1d-2. Tailwind translucent black/white fills (e.g. striped table rows) → soft warm tint */
+[data-theme="light"] .home-root :is([class*="bg-black/"],[class*="bg-white/"]):not(.kb-frame *):not(a):not(button) {
+  background-color: rgba(249,115,22,0.055);
+}
+
+/* 1e. Hero details */
+[data-theme="light"] .home-root h1 { text-shadow: none !important; }
+[data-theme="light"] .home-root form[role="search"] > div {
+  box-shadow: 0 0 0 1px rgba(249,115,22,0.25), 0 20px 50px rgba(27,22,34,0.12) !important;
+}
+[data-theme="light"] .home-root form[role="search"] > div:focus-within {
+  box-shadow: 0 0 0 3px rgba(249,115,22,0.5), 0 24px 60px rgba(249,115,22,0.22) !important;
+}
+
+/* 1f. Trust ticker */
+[data-theme="light"] .home-root .animate-marquee span { color: #9a3412; }
+[data-theme="light"] .home-root .animate-marquee span span { color: rgba(194,65,12,0.45); }
+
+/* 1g. Service cards were hard-coded navy → white cards with colour accents */
+[data-theme="light"] .home-root .service-card {
+  background:
+    radial-gradient(260px 120px at 100% 0%, color-mix(in srgb, var(--card-color) 14%, transparent), transparent 70%),
+    linear-gradient(145deg, #ffffff 0%, #faf8fd 100%) !important;
+  border: 1px solid color-mix(in srgb, var(--card-color) 22%, var(--border));
+  box-shadow: 0 1px 2px rgba(27,22,34,0.05), 0 12px 30px rgba(27,22,34,0.08);
+}
+[data-theme="light"] .home-root .service-card:hover {
+  box-shadow: 0 24px 60px color-mix(in srgb, var(--card-color) 35%, transparent), 0 0 0 1px color-mix(in srgb, var(--card-color) 45%, transparent);
+}
+[data-theme="light"] .home-root .service-card-accent { height: 3px; opacity: 1; }
+
+/* Live status tiles use pale text on tinted white — keep them readable */
+[data-theme="light"] .home-root .stat-3d { text-shadow: 0 2px 10px rgba(27,22,34,0.10); }
+
+/* ───────────── PART 2 — LIGHT-ONLY GRAPHICS & MOTION ───────────── */
+
+/* 2a. Hero: living pastel mesh + slow rotating dashed ring */
+[data-theme="light"] .home-root .bg-hero::before {
+  content: ""; position: absolute; inset: -20%; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(38% 34% at 20% 26%, rgba(251,146,60,0.42), transparent 70%),
+    radial-gradient(34% 30% at 82% 20%, rgba(96,165,250,0.36), transparent 70%),
+    radial-gradient(40% 34% at 72% 82%, rgba(167,139,250,0.32), transparent 70%),
+    radial-gradient(30% 30% at 24% 86%, rgba(52,211,153,0.26), transparent 70%);
+  filter: blur(34px);
+}
+[data-theme="light"] .home-root .bg-hero::after {
+  content: ""; position: absolute; z-index: 0; pointer-events: none;
+  width: 560px; height: 560px; right: -140px; top: 70px; border-radius: 50%;
+  border: 2px dashed rgba(249,115,22,0.28);
+  box-shadow: inset 0 0 0 36px rgba(249,115,22,0.03), 0 0 0 80px rgba(59,130,246,0.025);
+}
+[data-theme="light"] .home-root .hero-orb { mix-blend-mode: multiply; }
+[data-theme="light"] .home-root .aurora { opacity: 0.35; }
+
+/* 2b. Headline: richer animated gradient */
+[data-theme="light"] .home-root h1 .text-gradient-gold-shimmer {
+  background-image: linear-gradient(100deg, #ea580c 0%, #dc2626 30%, #db2777 55%, #7c3aed 80%, #ea580c 100%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text; background-clip: text;
+}
+
+/* 2c. Section accent: animated underline on h2 */
+[data-theme="light"] .home-root section:not(.kb-frame) h2::after {
+  content: ""; display: block; height: 4px; width: 84px; margin: 14px auto 0; border-radius: 4px;
+  background: linear-gradient(90deg, #f97316, #ef4444, #8b5cf6, #3b82f6, #f97316);
+  background-size: 300% 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme="light"] .home-root .bg-hero::before { animation: lightMesh 24s ease-in-out infinite alternate; }
+  [data-theme="light"] .home-root .bg-hero::after  { animation: lightSpin 70s linear infinite; }
+  [data-theme="light"] .home-root h1 .text-gradient-gold-shimmer { animation: lightGradient 7s ease-in-out infinite; }
+  [data-theme="light"] .home-root section:not(.kb-frame) h2::after { animation: lightGradient 6s linear infinite; }
+
+  /* primary CTA: gliding light sheen */
+  [data-theme="light"] .home-root a.cta-glow-ring { position: relative; overflow: hidden; }
+  [data-theme="light"] .home-root a.cta-glow-ring::after {
+    content: ""; position: absolute; top: 0; left: -70%; width: 40%; height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.65), transparent);
+    transform: skewX(-20deg); animation: lightSheen 3.8s ease-in-out infinite; pointer-events: none;
+  }
+
+  /* hero stat tiles float gently, staggered */
+  [data-theme="light"] .home-root .bg-hero .grid > .glass-card { animation: lightBob 6s ease-in-out infinite; }
+  [data-theme="light"] .home-root .bg-hero .grid > .glass-card:nth-child(2) { animation-delay: -1.5s; }
+  [data-theme="light"] .home-root .bg-hero .grid > .glass-card:nth-child(3) { animation-delay: -3s; }
+  [data-theme="light"] .home-root .bg-hero .grid > .glass-card:nth-child(4) { animation-delay: -4.5s; }
+
+  /* service cards: icon bob + coloured shine sweep on hover */
+  [data-theme="light"] .home-root .service-card:hover .service-card-icon { animation: lightIcon 0.9s ease-in-out infinite; }
+  [data-theme="light"] .home-root .service-card::after {
+    content: ""; position: absolute; top: 0; left: -80%; width: 50%; height: 100%; pointer-events: none;
+    background: linear-gradient(115deg, transparent, color-mix(in srgb, var(--card-color) 22%, transparent), transparent);
+    transform: skewX(-18deg); transition: left 0.7s ease;
+  }
+  [data-theme="light"] .home-root .service-card:hover::after { left: 130%; }
+
+  /* white cards in lower sections lift on hover */
+  [data-theme="light"] .home-root [style*="rgba(255,255,255,0.0"]:not(.kb-frame *):not(a) { transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s ease; }
+  [data-theme="light"] .home-root [style*="rgba(255,255,255,0.0"]:not(.kb-frame *):not(a):hover {
+    transform: translateY(-6px);
+    box-shadow: 0 2px 4px rgba(27,22,34,0.05), 0 22px 48px rgba(249,115,22,0.16) !important;
+  }
+}
+
+@keyframes lightMesh {
+  0%   { transform: translate3d(-3%, -2%, 0) scale(1); }
+  50%  { transform: translate3d(3%, 2%, 0) scale(1.08); }
+  100% { transform: translate3d(-1%, 4%, 0) scale(1.03); }
+}
+@keyframes lightSpin     { to { transform: rotate(360deg); } }
+@keyframes lightGradient { 0% { background-position: 0% 50%; } 100% { background-position: 250% 50%; } }
+@keyframes lightSheen    { 0%, 55% { left: -70%; } 100% { left: 140%; } }
+@keyframes lightBob      { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes lightIcon     { 0%, 100% { transform: translateY(0) rotate(0); } 25% { transform: translateY(-4px) rotate(-6deg); } 75% { transform: translateY(-2px) rotate(6deg); } }
+
+/* Phones: lighter effects */
+@media (max-width: 767px) {
+  [data-theme="light"] .home-root .bg-hero::after { display: none; }
+  [data-theme="light"] .home-root .bg-hero::before { filter: blur(24px); }
+}

@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import "./animations.css";
+import "./home-light.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CustomCursor } from "@/components/ui/CustomCursor";
@@ -348,13 +349,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <main id="main" className="min-h-screen">{children}</main>
         <Footer />
         <DeferredFloating />
-
-        {/* Tidio live chat — lazyOnload keeps it off the critical path (no LCP/TBT impact) */}
-        <Script
-          id="tidio-chat"
-          src="//code.tidio.co/3zbersj35tmzw3k5amu8wfhotnazgupv.js"
-          strategy="lazyOnload"
-        />
       </body>
     </html>
   );
