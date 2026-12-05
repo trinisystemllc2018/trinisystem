@@ -7,6 +7,11 @@ const footerSections = [
     links: [
       { label: "HP Printer Repair",          href: "/hp-printer-repair" },
       { label: "Canon Printer Repair",       href: "/canon-printer-repair" },
+      { label: "Samsung Printer Repair",     href: "/samsung-printer-repair" },
+      { label: "Dell Printer Repair",        href: "/dell-printer-repair" },
+      { label: "Lexmark Printer Repair",     href: "/lexmark-printer-repair" },
+      { label: "Copier Repair Service",      href: "/copier-repair-service" },
+      { label: "Printer Maintenance",        href: "/printer-maintenance" },
       { label: "Epson Printer Repair",       href: "/epson-printer-repair" },
       { label: "Brother Printer Repair",     href: "/brother-printer-repair" },
       { label: "Printer Repair Near Me",     href: "/printer-repair-near-me" },

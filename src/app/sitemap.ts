@@ -6,6 +6,7 @@ import { ALL_FACEBOOK_SLUGS } from "@/lib/facebook-data";
 import { ALL_GARMIN_APPS_SLUGS } from "@/lib/garmin-apps-data";
 import { ALL_VACATION_GPS_SLUGS } from "@/lib/vacation-gps-data";
 import { ALL_HELP_SLUGS, ALL_TOOL_SLUGS } from "@/lib/help";
+import { ALL_CONV_SLUGS } from "@/lib/conv/pages";
 
 const BASE = "https://trinisystem.vercel.app";
 const NOW = new Date();
@@ -151,6 +152,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...static_pages,
     ...help_pages,
+    ...ALL_CONV_SLUGS.map((slug) => ({ url: `${BASE}/${slug}`, lastModified: NOW, changeFrequency: "weekly" as const, priority: 0.92 })),
     ...printer_pages,
     ...garmin_pages,
     ...garmin_seo_pages,
