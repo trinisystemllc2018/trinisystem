@@ -139,7 +139,7 @@ const schemas = [
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: "What's the HP printer support phone number?",
-        acceptedAnswer: { "@type": "Answer", text: "For independent HP printer service, book a session with Trini System online. We're an independent HP printer repair provider — not affiliated with HP Inc. — but we have 8 years of experience servicing HP DeskJet, OfficeJet, ENVY, and LaserJet models. For warranty-covered service, contact HP directly at 1-800-474-6836." } },
+        acceptedAnswer: { "@type": "Answer", text: "For independent HP printer service, book a session with Trini System online. We're an independent HP printer repair provider — not affiliated with HP Inc. — but we have 8 years of experience servicing HP DeskJet, OfficeJet, ENVY, and LaserJet models. Call or text Trini System at 1-347-953-1531. For warranty-covered service, contact HP directly via hp.com/support." } },
       { "@type": "Question", name: "Is Trini System an authorized HP service center?",
         acceptedAnswer: { "@type": "Answer", text: "No — Trini System LLC is an independent HP repair provider, not an authorized HP service center. This means we can service printers regardless of warranty status (in or out of warranty), at lower prices, with faster turnaround. For warranty service on covered defects, contact HP directly." } },
       { "@type": "Question", name: "How does HP printer service work?",
@@ -165,6 +165,7 @@ export default function HPPrinterServicePage() {
       <div className="bg-gradient-to-r from-blue-700 to-blue-600 text-white py-3 text-center text-sm font-semibold">
         🖨️ HP Printer Service — Independent · 24/7 ·{" "}
         <a href="/book" className="underline font-bold hover:text-blue-200">Book online</a>
+        {" "}or call <a href="tel:+13479531531" className="underline font-bold hover:text-blue-200">1-347-953-1531</a>
         {" "}· From $49
       </div>
 
@@ -325,7 +326,7 @@ export default function HPPrinterServicePage() {
           <p className="text-sm text-amber-900 leading-relaxed">
             Trini System LLC is an <strong>independent HP printer repair provider</strong> — we are not affiliated with,
             endorsed by, or authorized by HP Inc. For warranty-covered defects on HP printers, contact HP directly
-            at <strong>1-800-474-6836</strong> or hp.com/support. We provide independent paid service for
+            through hp.com/support. To reach Trini System, call <strong>1-347-953-1531</strong>. We provide independent paid service for
             software, driver, network, error code, and other software-related HP issues — typically faster and at
             lower cost than authorized service for non-warranty work.
           </p>
@@ -340,13 +341,13 @@ export default function HPPrinterServicePage() {
           </div>
           <div className="space-y-4">
             {[
-              { q: "How do I contact independent HP printer support?", a: "For independent HP printer service: Trini System — book online ($49 flat). For HP&apos;s official support (warranty-covered): 1-800-474-6836. For software/driver/network HP issues, we&apos;re typically faster and cheaper than HP&apos;s official line." },
-              { q: "Is Trini System an authorized HP service center?", a: "No — we&apos;re an independent HP repair provider, not an authorized service center. This is a feature, not a bug: we service HP printers regardless of warranty status, faster, and at lower cost. For warranty-covered hardware defects, contact HP directly first." },
-              { q: "Can I get HP printer service near me?", a: "Yes — we provide remote HP service to customers in all 50 US states. Because the work is done remotely, you don&apos;t need a local shop. We connect to your computer, fix the HP issue, and you watch every step. From $49." },
-              { q: "How fast is HP service?", a: "Phone pickup: under 5 minutes. Average fix time once we&apos;re connected: 15 minutes for HP DeskJet/ENVY offline issues, 25 minutes for OfficeJet Pro WiFi issues, 20 minutes for LaserJet driver problems. Same-day every time." },
+              { q: "How do I contact independent HP printer support?", a: "For independent HP printer service, call Trini System at 1-347-953-1531 or book online ($49 flat). For HP’s official warranty support, visit hp.com/support. For software/driver/network HP issues, we’re typically faster and cheaper than HP’s official line." },
+              { q: "Is Trini System an authorized HP service center?", a: "No — we’re an independent HP repair provider, not an authorized service center. This is a feature, not a bug: we service HP printers regardless of warranty status, faster, and at lower cost. For warranty-covered hardware defects, contact HP directly first." },
+              { q: "Can I get HP printer service near me?", a: "Yes — we provide remote HP service to customers in all 50 US states. Because the work is done remotely, you don’t need a local shop. We connect to your computer, fix the HP issue, and you watch every step. From $49." },
+              { q: "How fast is HP service?", a: "Phone pickup: under 5 minutes. Average fix time once we’re connected: 15 minutes for HP DeskJet/ENVY offline issues, 25 minutes for OfficeJet Pro WiFi issues, 20 minutes for LaserJet driver problems. Same-day every time." },
               { q: "What HP models do you service?", a: "Current models: DeskJet 4155e, 2755e, 3755, 4255e; ENVY 6055e, 6455e, 7955e; OfficeJet Pro 9015e, 9025e, 8710; LaserJet M404n, M454dw, Pro M404dn. Plus older HP DeskJet, OfficeJet, ENVY, and LaserJet models. Book a session for any HP." },
               { q: "Will my HP warranty be voided if I use Trini System?", a: "No. We do not perform any work that voids HP warranties — we only do software, driver, network, and configuration work that the user could perform themselves. We never modify firmware in ways HP prohibits, and we never replace parts." },
-              { q: "Do you fix HP error OXc19a0035 remotely?", a: "Yes. HP error OXc19a0035 is an ink system failure. We walk you through cartridge removal, contact cleaning, and the proper reseat sequence. About 80% are fixed remotely without any new parts. For genuine hardware failures, we&apos;ll diagnose and recommend HP&apos;s authorized service." },
+              { q: "Do you fix HP error OXc19a0035 remotely?", a: "Yes. HP error OXc19a0035 is an ink system failure. We walk you through cartridge removal, contact cleaning, and the proper reseat sequence. About 80% are fixed remotely without any new parts. For genuine hardware failures, we’ll diagnose and recommend HP’s authorized service." },
               { q: "Do you offer Spanish-language HP service?", a: "Sí. Hablamos español. Servicio técnico de impresoras HP en español, todos los modelos. Reserve en línea." },
             ].map(({ q, a }, i) => (
               <details key={i} className="group rounded-2xl border border-gray-100 bg-gray-50 overflow-hidden">

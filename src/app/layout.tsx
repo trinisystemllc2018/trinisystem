@@ -127,6 +127,7 @@ const localBusinessSchema = {
   "description": "Expert remote printer repair & PC support for HP, Canon, Epson, Brother. Free TriniCleaner download. Serving all 50 states from Corona, Queens, NY.",
   "url": BASE_URL,
   "email": "trinisystemllc@gmail.com",
+  "telephone": "+1-347-953-1531",
   "foundingDate": "2016",
   "priceRange": "$$",
   "currenciesAccepted": "USD",
@@ -249,10 +250,12 @@ const organizationSchema = {
   "@id": `${BASE_URL}/#organization`,
   "name": "Trini System LLC",
   "url": BASE_URL,
+  "telephone": "+1-347-953-1531",
   "logo": `${BASE_URL}/logo.png`,
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "customer support",
+    "telephone": "+1-347-953-1531",
     "areaServed": "US",
     "availableLanguage": ["English", "Spanish"],
     "hoursAvailable": {

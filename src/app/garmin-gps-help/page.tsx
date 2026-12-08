@@ -480,7 +480,7 @@ export default function GarminGPSHelpPage() {
             affiliated with, endorsed by, or authorized by Garmin Ltd. or its subsidiaries.
             Garmin®, DriveSmart®, Nuvi®, eTrex®, Forerunner®, Fenix®, Venu®, and related marks are
             registered trademarks of Garmin Ltd. For warranty-covered defects, contact Garmin
-            directly at <strong>1-800-800-1020</strong> or garmin.com/support. We provide independent
+            through garmin.com/support. To reach Trini System, call <strong>1-347-953-1531</strong>. We provide independent
             paid service for software, firmware, map, and configuration issues — typically faster
             and at lower cost than authorized service for non-warranty work.
           </p>
