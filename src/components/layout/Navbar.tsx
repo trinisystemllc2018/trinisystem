@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import {
   Home, Printer, Monitor, MapPin, BookOpen, Zap, Phone, CalendarCheck, Menu, X, Download,
 } from "lucide-react";
-import { BOOKING_LABEL, BOOKING_HREF, DOWNLOAD_URL } from "@/lib/utils";
+import { BOOKING_LABEL, BOOKING_HREF, DOWNLOAD_URL, PHONE_DISPLAY, PHONE_TEL } from "@/lib/utils";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const navLinks = [
@@ -82,6 +82,15 @@ export function Navbar() {
             {/* Right actions */}
             <div className="flex items-center gap-2">
               <ThemeToggle className="hidden sm:inline-flex" />
+
+              <a
+                href={`tel:${PHONE_TEL}`}
+                aria-label={`Call Trini System at ${PHONE_DISPLAY}`}
+                className="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold whitespace-nowrap"
+                style={{ background: "var(--surface)", border: "1px solid var(--border)", color: "var(--text)" }}
+              >
+                <Phone size={14} /> {PHONE_DISPLAY}
+              </a>
 
               <a
                 href={DOWNLOAD_URL}

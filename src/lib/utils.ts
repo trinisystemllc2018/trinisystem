@@ -203,3 +203,8 @@ export const SERVICES = [
   },
 ];
 
+
+
+/** Trini System LLC business phone (our own line — never a manufacturer's number). */
+export const PHONE_DISPLAY = "1-347-953-1531";
+export const PHONE_TEL = "+13479531531";

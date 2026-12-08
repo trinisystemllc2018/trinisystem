@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BOOKING_LABEL, BOOKING_HREF, DOWNLOAD_URL, MAPS_URL, OFFICIAL_SITE, SOCIAL } from "@/lib/utils";
+import { BOOKING_LABEL, BOOKING_HREF, DOWNLOAD_URL, MAPS_URL, OFFICIAL_SITE, SOCIAL, PHONE_DISPLAY, PHONE_TEL } from "@/lib/utils";
 
 const footerSections = [
   {
@@ -91,6 +91,12 @@ export function Footer() {
               className="font-bold px-6 py-3.5 rounded-2xl transition-transform hover:scale-[1.03] shadow-lg" style={{ background: "var(--surface-solid)", color: "var(--primary)" }}
             >
               📞 {BOOKING_LABEL}
+            </a>
+            <a
+              href={`tel:${PHONE_TEL}`}
+              className="font-bold px-6 py-3.5 rounded-2xl transition-transform hover:scale-[1.03]" style={{ background: "var(--surface-solid)", color: "var(--primary)" }}
+            >
+              Call Trini System: {PHONE_DISPLAY}
             </a>
             <Link
               href="/contact"
@@ -203,7 +209,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4" style={{ borderTop: "1px solid var(--border)" }}>
           <p className="text-xs t-faint text-center md:text-left">
-            © 2016–2026 Trini System LLC · Corona, Queens, NY · Independent tech support — not affiliated with HP, Canon, Epson, Brother or Best Buy.
+            © 2016–2026 Trini System LLC · Corona, Queens, NY · Phone: <a href={`tel:${PHONE_TEL}`} className="underline">{PHONE_DISPLAY}</a> · Independent tech support — not affiliated with HP, Canon, Epson, Brother or Best Buy.
           </p>
           <div className="flex items-center gap-3">
             {["24/7 Available", "Est. 2016", "All 50 States", "4.9★ Google"].map(b => (
