@@ -1,0 +1,12 @@
+# Trini System LLC
+
+> Independent remote tech support for printers (HP, Canon, Epson, Brother), PCs and GPS devices, serving all 50 US states from Corona, Queens, NY. Not affiliated with HP, Canon, Epson, Brother or Garmin.
+
+## Contact
+- Phone (Trini System LLC): 1-347-953-1531
+- Email: trinisystemllc@gmail.com
+- Book online: https://trinisystem.vercel.app/book
+- Address: 52-09 99th St Apt 8S, Corona, NY 11368
+
+## Notes
+- Trini System is an independent provider, not an authorized service center. For manufacturer warranty service, use the manufacturer's official support site (e.g. hp.com/support, garmin.com/support).
