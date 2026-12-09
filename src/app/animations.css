@@ -446,3 +446,20 @@
   }
   .typewriter { white-space: normal; border-right: none; }
 }
+
+/* ────────────────────────────────────────────────
+   SAFETY NET — never leave content invisible.
+   If the scroll observer has not revealed an element
+   within 2.5s, show it anyway (no JS required).
+──────────────────────────────────────────────── */
+@keyframes revealSafety { to { opacity: 1; transform: none; } }
+.js .reveal-from-left:not(.is-visible),
+.js .reveal-from-right:not(.is-visible),
+.js .reveal-from-top:not(.is-visible),
+.js .reveal-from-bottom:not(.is-visible),
+.js .reveal-zoom:not(.is-visible),
+.js .reveal-fade:not(.is-visible),
+.js .reveal-rotate:not(.is-visible),
+.js .scroll-reveal:not(.is-visible) {
+  animation: revealSafety 0.4s ease 2.5s forwards;
+}
