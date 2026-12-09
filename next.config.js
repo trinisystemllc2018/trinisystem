@@ -66,6 +66,9 @@ const nextConfig = {
 
   async redirects() {
     return [
+      { source: "/index", destination: "/", permanent: true },
+      { source: "/index.html", destination: "/", permanent: true },
+      { source: "/home", destination: "/", permanent: true },
       { source: "/fix", destination: "/printer-support", permanent: true },
       { source: "/support", destination: "/printer-support", permanent: false },
       { source: "/hp-offline", destination: "/hp-printer-offline", permanent: true },
