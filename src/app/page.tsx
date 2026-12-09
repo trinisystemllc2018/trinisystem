@@ -41,6 +41,34 @@ const SERVICES = [
   { icon: "⚡", label: "Free PC Cleaner",    sub: "TriniCleaner — download free",     href: "/products",               color: "#f97316", glow: "rgba(249,115,22,0.5)"  },
 ];
 
+
+const HOME_FAQS = [
+  {
+    q: "Who can fix my printer remotely online?",
+    a: "Trini System LLC technicians connect remotely to fix HP, Canon, Epson, and Brother printers across the USA. You stay at your computer and watch while we clear offline errors, reinstall drivers, fix print queues and set up Wi-Fi. If the problem is a broken physical part, we tell you before you pay, because that needs a hands-on technician.",
+  },
+  {
+    q: "Which printer brands do you support remotely?",
+    a: "We support HP, Canon, Epson, and Brother printers, including offline errors, driver problems, error codes and Wi-Fi setup. We also help with Samsung, Dell and Lexmark printers and with copiers on the software and network side.",
+  },
+  {
+    q: "How does remote computer and printer help work?",
+    a: "You book online, we connect to your computer with a one-time session while you watch, fix the problem, and disconnect when we are done. We never ask for your passwords. Remote help covers software, drivers, network settings, viruses and slow PCs. It cannot repair broken hardware.",
+  },
+  {
+    q: "How fast is remote support and is the diagnosis free?",
+    a: "The diagnosis is free, and most software problems are fixed in a single session. We are available 24/7 across all 50 US states.",
+  },
+  {
+    q: "Do you remove viruses and malware remotely?",
+    a: "Yes. We scan, remove malware and pop-up hijacks, and clean up browsers remotely, and we will tell you if a computer needs a hands-on repair instead.",
+  },
+  {
+    q: "Can you help with Gmail, Facebook and GPS updates too?",
+    a: "Yes. We walk you through Gmail and Facebook sign-in and security problems and update Garmin and TomTom GPS maps. We never ask for your password or verification codes.",
+  },
+];
+
 const TRUST_STATS = [
   { val: "4.9★", label: "Google Rating",  color: "#fb923c" },
   { val: "47",   label: "5-Star Reviews", color: "#10b981" },
@@ -58,6 +86,13 @@ const TICKER_ITEMS = [
   "👴 Senior-Friendly",
   "💰 50% Less Than Geek Squad",
 ];
+
+
+const HOME_FAQ_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: HOME_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
 
 export default function Home() {
   return (
@@ -92,13 +127,13 @@ export default function Home() {
           <div className="text-center mb-6">
             <h1 className="font-black t-text leading-[1.05] tracking-tight"
               style={{ fontSize: "clamp(2.6rem,7vw,5rem)", textShadow: "0 4px 30px rgba(0,0,0,0.5)" }}>
-              Your Tech Problem,
-              <span className="block text-gradient-gold-shimmer" style={{ fontSize: "clamp(2.8rem,7.5vw,5.5rem)" }}>
-                Fixed Today.
+              Remote Printer Repair &amp; PC Support
+              <span className="block text-gradient-gold-shimmer" style={{ fontSize: "clamp(2.2rem,6vw,4.4rem)" }}>
+                Across the USA — Fixed Today.
               </span>
             </h1>
             <p className="animate-fade-up delay-200 t-muted text-lg md:text-xl mt-5 max-w-2xl mx-auto">
-              Real technicians fix printers, slow computers, GPS devices, Gmail, and Facebook — remotely in minutes. Senior-friendly. 24/7.
+              Trini System LLC technicians fix HP, Canon, Epson, and Brother printers, slow computers, GPS devices, Gmail, and Facebook remotely across the USA in minutes — senior-friendly, 24/7, with a free diagnosis.
             </p>
           </div>
 
@@ -208,6 +243,27 @@ export default function Home() {
           <BelowFoldSections />
         </Suspense>
       </div>
+
+      {/* ══ FAQ — server-rendered, visible, no JS needed ══ */}
+      <section className="bg-section-dark py-16 px-4" aria-label="Frequently asked questions">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_FAQ_LD) }} />
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-black t-text text-center mb-8">
+            Frequently Asked Questions About Remote Tech Support
+          </h2>
+          <div className="space-y-3">
+            {HOME_FAQS.map((f) => (
+              <details key={f.q} className="glass-card rounded-2xl p-5">
+                <summary className="font-black t-text cursor-pointer">{f.q}</summary>
+                <p className="faq-answer t-muted mt-3 leading-relaxed">{f.a}</p>
+              </details>
+            ))}
+          </div>
+          <p className="t-faint text-sm text-center mt-6">
+            More answers: <Link href="/printer-offline-fix" className="underline">fix a printer that is offline</Link> · <Link href="/is-remote-computer-repair-safe" className="underline">is remote repair safe?</Link> · <Link href="/hp-printer-repair" className="underline">HP printer repair</Link>
+          </p>
+        </div>
+      </section>
 
       {/* ══ Hidden H1 for additional SEO context ══ */}
       <div className="sr-only">

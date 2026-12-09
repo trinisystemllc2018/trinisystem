@@ -13,33 +13,33 @@
    1. DIRECTIONAL SCROLL REVEALS
    Apply class + scroll-reveal-v2 to trigger via IO
 ─────────────────────────────────────────────── */
-.reveal-from-left,
-.reveal-from-right,
-.reveal-from-top,
-.reveal-from-bottom,
-.reveal-zoom,
-.reveal-fade,
-.reveal-rotate {
+.js .reveal-from-left,
+.js .reveal-from-right,
+.js .reveal-from-top,
+.js .reveal-from-bottom,
+.js .reveal-zoom,
+.js .reveal-fade,
+.js .reveal-rotate {
   opacity: 0;
   transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1),
               transform 0.9s cubic-bezier(0.22,1,0.36,1);
   /* will-change omitted at rest — browser promotes layer on its own when needed */
 }
-.reveal-from-left   { transform: translateX(-60px); }
-.reveal-from-right  { transform: translateX(60px); }
-.reveal-from-top    { transform: translateY(-50px); }
-.reveal-from-bottom { transform: translateY(50px); }
-.reveal-zoom        { transform: scale(0.85); }
-.reveal-fade        { transform: none; }
-.reveal-rotate      { transform: rotate(-8deg) translateY(40px); }
+.js .reveal-from-left { transform: translateX(-60px); }
+.js .reveal-from-right { transform: translateX(60px); }
+.js .reveal-from-top { transform: translateY(-50px); }
+.js .reveal-from-bottom { transform: translateY(50px); }
+.js .reveal-zoom { transform: scale(0.85); }
+.js .reveal-fade { transform: none; }
+.js .reveal-rotate { transform: rotate(-8deg) translateY(40px); }
 
-.reveal-from-left.is-visible,
-.reveal-from-right.is-visible,
-.reveal-from-top.is-visible,
-.reveal-from-bottom.is-visible,
-.reveal-zoom.is-visible,
-.reveal-fade.is-visible,
-.reveal-rotate.is-visible {
+.js .reveal-from-left.is-visible,
+.js .reveal-from-right.is-visible,
+.js .reveal-from-top.is-visible,
+.js .reveal-from-bottom.is-visible,
+.js .reveal-zoom.is-visible,
+.js .reveal-fade.is-visible,
+.js .reveal-rotate.is-visible {
   opacity: 1;
   transform: none;
 }

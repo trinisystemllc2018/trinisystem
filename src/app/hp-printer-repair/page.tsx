@@ -89,6 +89,16 @@ const schemas = [
       },
       {
         "@type": "Question",
+        name: "Is HP's own printer support free, and how are you different?",
+        acceptedAnswer: { "@type": "Answer", text: "HP offers official support at support.hp.com, with warranty service for eligible printers. Trini System LLC is an independent remote tech-support company, not affiliated with HP Inc. We are a good fit when you want a technician to connect to your computer and fix offline, driver, Wi-Fi or print-queue problems for you in one session, from $49, with no fee if we cannot fix it." },
+      },
+      {
+        "@type": "Question",
+        name: "Can you fix a broken HP printer remotely?",
+        acceptedAnswer: { "@type": "Answer", text: "Remote service fixes software, driver, network and settings problems. If the printer has a physical fault such as a dead printhead, worn rollers or a failed fuser, it needs a hands-on technician or a replacement, and we will tell you that before you pay." },
+      },
+      {
+        "@type": "Question",
         name: "What HP printer models do you support?",
         acceptedAnswer: { "@type": "Answer", text: "Trini System supports all HP printer models including DeskJet (4155e, 2755e, 3755, 4255e), ENVY (6055e, 6455e, 7955e), OfficeJet Pro (9015e, 9025e, 8710), and LaserJet (M404n, M454dw, Pro M404dn). Book a session for any HP model not listed." },
       },
@@ -215,6 +225,46 @@ export default function HPPrinterRepairPage() {
                 <div className="text-xs text-blue-200 mt-1">{label}</div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* QUICK ANSWER — direct, quotable summary for Google and AI answers */}
+      <section aria-label="HP printer repair quick answer" className="bg-white py-10 border-b border-gray-100">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="rounded-2xl border-l-4 border-blue-600 bg-blue-50 p-6">
+            <h2 className="text-xl font-black text-gray-900 mb-2">Can an HP printer be repaired remotely?</h2>
+            <p className="speakable-summary text-gray-700 leading-relaxed">
+              Yes, for software problems. Trini System LLC fixes HP DeskJet, ENVY, OfficeJet Pro and LaserJet
+              printers remotely, including offline errors, driver and Windows 11 problems, stuck print queues,
+              Wi-Fi setup and error codes such as OXc19a0035. Remote service starts at $49 and covers all 50
+              US states. Broken physical parts (rollers, printheads, fusers) need a hands-on technician,
+              and we tell you which one you have before you pay.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-4 mt-5 text-sm">
+              <div>
+                <p className="font-black text-gray-900 mb-1">✅ Fixed remotely</p>
+                <ul className="list-disc pl-5 text-gray-600 space-y-1">
+                  <li>HP printer offline or &quot;not responding&quot;</li>
+                  <li>Driver errors after a Windows 11 update</li>
+                  <li>Wi-Fi and HP Smart setup</li>
+                  <li>Print queue stuck, blank or slow pages</li>
+                </ul>
+              </div>
+              <div>
+                <p className="font-black text-gray-900 mb-1">🔧 Needs hands-on repair</p>
+                <ul className="list-disc pl-5 text-gray-600 space-y-1">
+                  <li>Paper jams from worn rollers</li>
+                  <li>Dead or clogged printhead</li>
+                  <li>Fuser, laser or power-board failure</li>
+                </ul>
+              </div>
+            </div>
+            <p className="text-sm text-gray-500 mt-4">
+              Not sure which category you&apos;re in? Start with our{" "}
+              <Link href="/printer-offline-fix" className="text-blue-700 font-bold underline">printer offline fix guide</Link>{" "}
+              or <Link href="/is-remote-computer-repair-safe" className="text-blue-700 font-bold underline">how remote repair works and stays safe</Link>.
+            </p>
           </div>
         </div>
       </section>
@@ -363,6 +413,8 @@ export default function HPPrinterRepairPage() {
               { q: "What is HP printer error OXc19a0035 and how do I fix it?", a: "Error OXc19a0035 is an ink system failure. Remove all ink cartridges, wait 60 seconds, reinstall firmly until they click. If the error persists, our technicians resolve this remotely in about 20 minutes without hardware replacement. Book online." },
               { q: "Why won't my HP DeskJet connect to WiFi?", a: "HP DeskJet WiFi failures usually stem from a stale IP address or router channel conflict. Restart both devices. On the printer, hold the Wireless button until blinking, then press your router's WPS button within 2 minutes. Alternatively, use HP Smart app to run a fresh wireless setup. We fix this remotely in 15 minutes." },
               { q: "How much does HP printer repair cost?", a: "HP printer repair starts at $49 — approximately 50% less than Geek Squad ($100–$200). Most HP issues are resolved in one 30-minute session. No fix = no fee. You only pay when your HP printer is fully working." },
+              { q: "Is HP's own printer support free, and how are you different?", a: "HP offers official support at support.hp.com, with warranty service for eligible printers. Trini System LLC is an independent remote tech-support company, not affiliated with HP Inc. We are a good fit when you want a technician to connect to your computer and fix offline, driver, Wi-Fi or print-queue problems for you in one session, from $49, with no fee if we cannot fix it." },
+              { q: "Can you fix a broken HP printer remotely?", a: "Remote service fixes software, driver, network and settings problems. If the printer has a physical fault such as a dead printhead, worn rollers or a failed fuser, it needs a hands-on technician or a replacement, and we will tell you that before you pay." },
               { q: "Can HP LaserJet issues be fixed remotely?", a: "Yes. HP LaserJet driver errors, offline issues, firmware problems, and print queue issues are all fixed remotely. We've resolved hundreds of HP LaserJet M404n, Pro M454dw, and M210dw issues without the customer dropping off any hardware." },
             ].map(({ q, a }, i) => (
               <details key={i} className="group rounded-2xl border border-gray-100 bg-white overflow-hidden">

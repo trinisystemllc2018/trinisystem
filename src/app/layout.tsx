@@ -120,7 +120,7 @@ export const metadata: Metadata = {
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": `${BASE_URL}/#business`,
   "name": "Trini System LLC",
   "alternateName": ["Trini System", "TriniSystem", "Trini System LLC Tech Support"],
@@ -293,7 +293,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* No-flash theme init — runs before paint, picks saved choice or system pref */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('trini-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
+            __html: `document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('trini-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
           }}
         />
         {/* Preconnect to speed up any remaining third-party origins */}
