@@ -60,7 +60,7 @@ export function ConvPageView({ slug }: { slug: string }) {
 
           {/* Problems */}
           <section className="mb-12">
-            <h2 className="text-2xl md:text-3xl font-black mb-5">Common {d.brand.toLowerCase()} problems we fix</h2>
+            <h2 className="text-2xl md:text-3xl font-black mb-5">{d.problemsHeading ?? `Common ${d.brand.toLowerCase()} problems we fix`}</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {d.problems.map((p) => (
                 <div key={p.t} className={`${card} p-4`}><h3 className="font-black">{p.t}</h3><p className="text-sm text-[var(--text-muted)] mt-1">{p.d}</p></div>
@@ -100,7 +100,7 @@ export function ConvPageView({ slug }: { slug: string }) {
 
           {/* Mid CTA */}
           <section className="rounded-3xl p-8 text-center mb-12" style={ctaStyle}>
-            <h2 className="text-2xl font-black mb-2">Ready to get your {d.brand.toLowerCase()} working?</h2>
+            <h2 className="text-2xl font-black mb-2">{d.readyHeading ?? `Ready to get your ${d.brand.toLowerCase()} working?`}</h2>
             <p className="opacity-90 mb-5">Remote service for all 50 states · From $49 · No fix = no fee</p>
             <Link href={BOOKING_HREF} className="inline-block bg-white text-black rounded-2xl px-8 py-4 font-black">Book Online →</Link>
           </section>
@@ -117,7 +117,7 @@ export function ConvPageView({ slug }: { slug: string }) {
 
           {/* Related */}
           <nav aria-label="Related" className="mb-10">
-            <h2 className="text-lg font-black mb-3">More printer help</h2>
+            <h2 className="text-lg font-black mb-3">{d.moreHeading ?? "More printer help"}</h2>
             <div className="flex flex-wrap gap-2">
               {[...d.related, ...others.map((s) => ({ href: `/${s}`, label: CONV_PAGES[s].h1.split(" — ")[0] }))].map((l) => (
                 <Link key={l.href} href={l.href} className="rounded-xl border border-[var(--border)] px-4 py-2 text-sm font-bold hover:border-[var(--primary)]">{l.label} →</Link>

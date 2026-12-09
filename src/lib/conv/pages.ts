@@ -17,6 +17,9 @@ export type ConvPage = {
   needsHardware: string[];
   insight?: { title: string; body: string };
   tool?: "maintenance";
+  problemsHeading?: string;
+  readyHeading?: string;
+  moreHeading?: string;
   faqs: { q: string; a: string }[];
   related: { href: string; label: string }[];
 };
@@ -27,8 +30,12 @@ const REL = {
   canon: { href: "/canon-printer-repair", label: "Canon Printer Repair" },
   brother: { href: "/brother-printer-repair", label: "Brother Printer Repair" },
   near: { href: "/printer-repair-near-me", label: "Printer Repair Near Me" },
-  offline: { href: "/help/how-to-fix-a-printer-that-is-offline", label: "Fix a Printer That Is Offline" },
+  offline: { href: "/printer-offline-fix", label: "Fix a Printer That Is Offline" },
   maint: { href: "/printer-maintenance", label: "Printer Maintenance" },
+  pc: { href: "/computer-help", label: "Computer Help & Remote PC Support" },
+  virus: { href: "/virus-removal", label: "Remote Virus & Malware Removal" },
+  gmail: { href: "/how-to/gmail-help", label: "Gmail Help for Seniors" },
+  facebook: { href: "/how-to/facebook-help", label: "Facebook Help for Seniors" },
   copier: { href: "/copier-repair-service", label: "Copier Repair Service" },
 };
 
@@ -69,6 +76,129 @@ export const CONV_PAGES: Record<string, ConvPage> = {
       { q: "Which copier brands do you support?", a: "Canon, HP, Ricoh, Konica Minolta, Kyocera, Toshiba, Xerox and Epson, for software and network issues." },
     ],
     related: [REL.canon, REL.hp, REL.epson, REL.offline],
+  },
+
+  "printer-offline-fix": {
+    slug: "printer-offline-fix",
+    brand: "Printer",
+    targetQueries: ["printer offline fix", "how to fix printer offline", "printer offline windows 11", "printer is offline how to fix", "hp printer offline", "canon printer offline", "epson printer offline", "brother printer offline"],
+    metaTitle: "Printer Offline Fix — HP, Canon, Epson, Brother",
+    metaDescription: "Printer showing offline? Fix it in minutes: 6 steps for Windows 10/11 and Mac, any brand. Still offline? We fix it remotely from $49. No fix = no fee.",
+    h1: "How to Fix a Printer That Shows Offline (HP, Canon, Epson & Brother)",
+    sub: "Follow the six steps below, in order. Most offline printers are back online by step 4. If yours is not, we can connect remotely and fix it for you.",
+    tldr: "A printer shows offline when your computer cannot talk to it: usually a Wi-Fi change, a stuck print queue, the “Use Printer Offline” setting, or an outdated port or driver. Turn the printer off and on, make sure it is on the same Wi-Fi as your computer, clear the print queue, uncheck “Use Printer Offline”, then remove and re-add the printer. Still offline after that? It is a port, driver or network setting, which we can fix remotely.",
+    problemsHeading: "Why a printer goes offline",
+    readyHeading: "Still showing offline? Let us fix it.",
+    moreHeading: "More printer offline help",
+    problems: [
+      { t: "Wi-Fi or router changed", d: "A new router, password or network name leaves the printer on the old network, so your computer cannot find it." },
+      { t: "“Use Printer Offline” is ticked", d: "Windows can switch this on after a failed print and keep the printer offline even when it is fine." },
+      { t: "Stuck print job", d: "One failed document blocks the queue and the printer looks offline until the queue is cleared." },
+      { t: "Wrong port or changed IP address", d: "The printer was given a new IP address but Windows still points at the old one." },
+      { t: "Driver damaged by an update", d: "A Windows update can break the driver or switch the printer to the wrong one." },
+      { t: "Printer asleep or in an error state", d: "A jam, open cover or low-ink warning can make the printer stop answering." },
+    ],
+    triage: [
+      { label: "Printer says offline on my Windows PC", remote: true },
+      { label: "Printer worked until I changed my Wi-Fi or router", remote: true },
+      { label: "Print jobs are stuck in the queue", remote: true },
+      { label: "Printer was offline after a Windows update", remote: true },
+      { label: "Printer will not power on at all", remote: false },
+      { label: "Printer shows a paper jam or hardware error that does not clear", remote: false },
+    ],
+    remoteFix: ["Clearing the print queue and restarting the print spooler", "Turning off “Use Printer Offline” and setting the default printer", "Rebuilding the printer port and setting a fixed IP address", "Reinstalling the correct driver for Windows 10/11 or Mac", "Reconnecting the printer to your Wi-Fi", "Setting up HP Smart, Canon, Epson or Brother software again"],
+    needsHardware: ["Printer does not turn on or loses power", "Paper jam or error that returns after clearing it", "Printhead, roller or fuser failure", "Wi-Fi module fault after trying every software fix"],
+    insight: { title: "The 6 steps, in order", body: "1) Turn the printer off, unplug it for 30 seconds, and turn it back on. 2) Check the printer and your computer are on the same Wi-Fi network (not a guest network). 3) On Windows open Settings → Bluetooth & devices → Printers & scanners, choose the printer, open the print queue and cancel every job. 4) In the print queue’s Printer menu, make sure “Use Printer Offline” is unticked. 5) Remove the printer and add it again. 6) Download the current driver from the maker’s own support site. On a Mac, open System Settings → Printers & Scanners, remove the printer, and add it again. If it is still offline, the cause is almost always the port, IP address or driver." },
+    faqs: [
+      { q: "Why does my printer keep saying offline?", a: "Usually because the connection between your computer and the printer was interrupted: a Wi-Fi change, a stuck print job, the Use Printer Offline setting, or a changed IP address. Clearing the queue and re-adding the printer fixes most cases." },
+      { q: "How do I get my printer back online on Windows 11?", a: "Go to Settings → Bluetooth & devices → Printers & scanners, select your printer, open the print queue, cancel stuck jobs and make sure Use Printer Offline is not ticked. If it stays offline, remove the printer and add it again." },
+      { q: "Does this work for HP, Canon, Epson and Brother?", a: "Yes. The offline problem is caused by Windows or Mac and your network, so the steps are the same for every brand. Brand-specific tools such as HP Smart are only needed if you have to reinstall the connection." },
+      { q: "Can you fix my offline printer remotely?", a: "Yes, in most cases. You book online, we connect to your computer while you watch, and we fix the port, driver or network setting. Remote service starts at $49 and you pay nothing if we cannot fix it." },
+      { q: "Will a new printer fix it?", a: "Usually not. Offline errors are almost always a software or network setting, so buying a new printer would give you the same problem. Try the steps above or book a remote fix first." },
+    ],
+    related: [REL.hp, REL.canon, REL.epson, REL.brother, REL.offline],
+  },
+
+  "is-remote-computer-repair-safe": {
+    slug: "is-remote-computer-repair-safe",
+    brand: "Remote PC",
+    targetQueries: ["is remote computer repair safe", "is remote tech support safe", "how does remote computer repair work", "remote pc support", "online computer tech support", "remote tech support scam"],
+    metaTitle: "Is Remote Computer Repair Safe? How It Works",
+    metaDescription: "Is remote computer repair safe? Yes, if you start the contact. How a remote session works, the scam signs to avoid, and what a safe technician does.",
+    h1: "Is Remote Computer Repair Safe? How Online Tech Support Works",
+    sub: "Remote repair is safe when you choose the company, start the call yourself, and watch the screen. Here is how a session works and how to spot a scam.",
+    tldr: "Remote computer repair is safe when you contact a company you chose yourself, you watch everything on screen, you never share passwords or verification codes, and you end the session when the work is finished. It is a scam when someone contacts you first, for example through a pop-up or an unexpected call, or asks for gift cards or cryptocurrency.",
+    problemsHeading: "How a safe remote session works",
+    readyHeading: "Want a technician you can watch work?",
+    moreHeading: "More remote support help",
+    problems: [
+      { t: "You start the contact", d: "You book online or call a number you found yourself. A legitimate company does not cold-call you or use a pop-up warning." },
+      { t: "A one-time code connects the session", d: "You open a remote-support tool and give a one-time code. Without it, the technician cannot connect." },
+      { t: "You watch every click", d: "You see the cursor move on your own screen and can end the session at any moment." },
+      { t: "The technician does not ask for passwords", d: "If a password is needed, you type it yourself. We never ask for your passwords or verification codes." },
+      { t: "Clear price before work", d: "You agree the price and the job first. Remote service from Trini System starts at $49, and there is no fee if we cannot fix the problem." },
+      { t: "You end the session and remove the tool", d: "When the job is done, the session closes and you can uninstall the remote tool." },
+    ],
+    triage: [
+      { label: "My computer is slow or has pop-ups", remote: true },
+      { label: "I think I have a virus or malware", remote: true },
+      { label: "My printer or Wi-Fi will not connect to my computer", remote: true },
+      { label: "Someone called me or a pop-up told me to call a number", remote: false },
+      { label: "My computer will not turn on", remote: false },
+      { label: "The screen is cracked or the keyboard is broken", remote: false },
+    ],
+    remoteFix: ["Slow computer and startup clean-up", "Virus, malware and pop-up removal", "Printer, driver and Wi-Fi problems", "Windows updates and errors", "Email, Gmail and account sign-in help", "Software installs and setup"],
+    needsHardware: ["Computer that will not power on", "Cracked screen or broken keyboard", "Failed hard drive, RAM or motherboard", "Computer with no internet connection at all"],
+    insight: { title: "Scam signs: hang up if you see any of these", body: "A pop-up says your computer is infected and gives a phone number. Someone calls you unexpectedly claiming to be Microsoft, Apple or your bank. You are told to hurry. You are asked to pay with gift cards, cryptocurrency or a wire transfer. You are asked to look away from the screen while they work. Do not call numbers from pop-ups. If you already gave access, disconnect from the internet, change your passwords from a different device, and contact your bank. The FTC has more guidance at consumer.ftc.gov." },
+    faqs: [
+      { q: "Is remote computer repair safe?", a: "Yes, if you contact the company yourself, watch the technician work on your screen, never share passwords or verification codes, and end the session afterwards. It is not safe if someone contacts you first." },
+      { q: "How does remote computer repair work?", a: "You contact a repair company and describe the problem. The technician has you open a remote-support tool and enter a one-time code. You approve the connection and watch while they diagnose and fix the problem. When they are finished, you end the session." },
+      { q: "Can a technician see my private files?", a: "While connected, a technician can see what is on your screen, so close personal documents and banking pages first. Stay at the computer and end the session if anything looks wrong." },
+      { q: "How do I know a tech support company is not a scam?", a: "You started the contact, you have a clear price in advance, you can watch every step, they never ask for passwords, and they do not ask for gift cards or cryptocurrency. Check reviews and their business address too." },
+      { q: "What can’t be fixed remotely?", a: "Physical faults: a computer that will not power on, a cracked screen, a failed drive or a broken keyboard. A good provider tells you this before you pay." },
+    ],
+    related: [REL.pc, REL.virus, REL.hp, REL.offline],
+  },
+
+  "gmail-facebook-account-help": {
+    slug: "gmail-facebook-account-help",
+    brand: "Account",
+    targetQueries: ["gmail and facebook account help", "gmail account help", "facebook account help", "online tech support for gmail", "gmail login problem help", "facebook account recovery help"],
+    metaTitle: "Gmail & Facebook Account Help — Remote Guide",
+    metaDescription: "Locked out of Gmail or Facebook? Official recovery steps, scam warnings and one-to-one remote help for sign-in, passwords and security. From $49.",
+    h1: "Gmail and Facebook Account Help: Remote Support Guide",
+    sub: "Neither Google nor Facebook has a public phone line for account help. Here is the official way back in, and how we can guide you through it step by step.",
+    tldr: "Gmail and Facebook recover accounts through their own official tools, not a phone number. For Gmail use Google’s account recovery page. For Facebook use facebook.com/hacked or the login-help page. Never pay anyone who promises to unlock an account, and never share your password or verification codes. If the steps confuse you, we can connect remotely and guide you through each screen while you do the sign-in yourself.",
+    problemsHeading: "Gmail and Facebook problems we help with",
+    readyHeading: "Want someone to guide you through it?",
+    moreHeading: "More account and email help",
+    problems: [
+      { t: "Forgot Gmail password or address", d: "We walk you through Google’s recovery tool and help you find which account is yours." },
+      { t: "Verification code not arriving", d: "We check your phone number, backup email and settings so codes reach you." },
+      { t: "Facebook account hacked", d: "We guide you through facebook.com/hacked, then lock the account down with two-factor sign-in." },
+      { t: "Fake friend requests and scam messages", d: "We help you spot, report and block them, and tighten your privacy settings." },
+      { t: "Spam and full Gmail storage", d: "We set up filters and clear space so email works again." },
+      { t: "Photos and attachments in email", d: "We show you how to attach, resize and send pictures in Gmail." },
+    ],
+    triage: [
+      { label: "I cannot sign in to Gmail or Facebook", remote: true },
+      { label: "I do not get my verification code", remote: true },
+      { label: "I get fake friend requests or scam messages", remote: true },
+      { label: "My Gmail storage is full", remote: true },
+      { label: "Google or Facebook has permanently disabled my account", remote: false },
+      { label: "Someone is asking me to pay to unlock my account", remote: false },
+    ],
+    remoteFix: ["Guiding you through official Gmail and Facebook recovery", "Setting up two-factor sign-in", "Spam filters and blocking senders", "Freeing Gmail storage", "Privacy and security settings", "Sending photos and attachments"],
+    needsHardware: ["Accounts that Google or Facebook has permanently disabled (only they can restore these)", "Accounts with no recovery phone, email or any proof of ownership", "Anyone offering to “unlock” an account for a fee: treat it as a scam"],
+    insight: { title: "What we will not do", body: "We cannot override Google or Facebook, and nobody legitimate can. We guide you through the official recovery tools so you stay in control, and we never ask for your password or verification codes. If someone claims they can recover your account for a fee, that is a scam." },
+    faqs: [
+      { q: "Is there a phone number for Gmail support?", a: "Google does not offer a general phone line for Gmail account help. Use Google’s account recovery page and the Google Account Help Center. Any number advertised as Gmail support is likely a scam." },
+      { q: "How do I recover a hacked Facebook account?", a: "Go to facebook.com/hacked and follow the prompts, then change your password and turn on two-factor authentication. We can guide you through each screen." },
+      { q: "Can you recover my Gmail or Facebook for me?", a: "No. Only Google and Facebook can restore an account. We guide you through their official tools and help you set up the account securely afterwards." },
+      { q: "Do you need my password?", a: "No. We never ask for passwords or verification codes. You type them yourself during the session." },
+      { q: "How much does account help cost?", a: "Remote help starts at $49, and you do not pay if we cannot help." },
+    ],
+    related: [REL.gmail, REL.facebook, REL.pc, REL.virus],
   },
 
   "samsung-printer-repair": {
