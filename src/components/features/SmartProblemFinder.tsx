@@ -35,7 +35,7 @@ const RESULTS: Record<string, Result> = {
       "Note down the exact error code shown on your printer display",
       "Turn the printer fully off (not just sleep) and unplug for 60 seconds",
       "Plug back in and power on — many errors clear this way",
-      "If the error returns, book a session with the exact code for a targeted fix",
+      "If the error returns, chat with the exact code for a targeted fix",
     ],
     cta: { label: "📅 Book — Error Code Expert", href: BOOKING_HREF },
     severity: "high",
@@ -50,7 +50,7 @@ const RESULTS: Record<string, Result> = {
       "Click 'Clean Now' and restart your PC",
     ],
     cta: { label: "⬇ Download TriniCleaner Free", href: DOWNLOAD_URL },
-    ctaSecondary: { label: "Still slow? Book a session →", href: BOOKING_HREF },
+    ctaSecondary: { label: "Still slow? Chat with us →", href: BOOKING_HREF },
     severity: "low",
   },
   pc_virus: {
@@ -59,10 +59,10 @@ const RESULTS: Record<string, Result> = {
     steps: [
       "Do NOT enter any passwords or credit card info on the affected computer",
       "Disconnect from the internet if possible",
-      "Book a session immediately — virus removal starts same day",
+      "Chat with us — virus removal starts same day",
       "We'll run Malwarebytes + a full system scan and remove all threats",
     ],
-    cta: { label: "📅 Book Now — Urgent Virus Help", href: BOOKING_HREF },
+    cta: { label: "💬 Chat Now — Urgent Virus Help", href: BOOKING_HREF },
     severity: "high",
   },
   gps_update: {
@@ -72,7 +72,7 @@ const RESULTS: Record<string, Result> = {
       "Connect your Garmin device to your computer via USB",
       "Open Garmin Express (or let us install it for you)",
       "Sign in and check for available map updates",
-      "Or book a session — we'll update it remotely while you watch",
+      "Or chat with us — we'll update it remotely while you watch",
     ],
     cta: { label: "📞 Get GPS Update Help", href: BOOKING_HREF },
     ctaSecondary: { label: "View GPS Guide →", href: "/guides" },
@@ -349,7 +349,7 @@ export function SmartProblemFinder() {
                   </div>
 
                   <p className="text-center text-sm text-gray-500 mt-4">
-                    Or book a session directly: <a href={BOOKING_HREF} className="text-blue-600 font-semibold hover:underline">{BOOKING_LABEL}</a> — available 24/7
+                    Or chat with us directly: <a href={BOOKING_HREF} className="text-blue-600 font-semibold hover:underline">{BOOKING_LABEL}</a> — available 24/7
                   </p>
                 </motion.div>
               )}

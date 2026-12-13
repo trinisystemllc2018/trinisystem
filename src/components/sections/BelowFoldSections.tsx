@@ -164,7 +164,7 @@ function CinematicStrip() {
             background: "linear-gradient(135deg, #f97316 0%, #ef4444 100%)",
             boxShadow: "0 12px 40px rgba(239,68,68,0.6)",
           }}>
-          📞 Talk to a Technician — {BOOKING_LABEL}
+          💬 Talk to a Technician — {BOOKING_LABEL}
         </a>
       </div>
     </section>
@@ -558,12 +558,12 @@ function ComparisonSection() {
               background: "linear-gradient(135deg, #f97316 0%, #ef4444 100%)",
               boxShadow: "0 8px 32px rgba(239,68,68,0.5)",
             }}>
-            📞 {BOOKING_LABEL} — Available Now
+            💬 {BOOKING_LABEL} — Available Now
           </a>
           <Link href="/contact"
             className="reveal-from-bottom glass-card click-ripple flex items-center justify-center gap-2 font-semibold py-4 px-8 rounded-2xl text-white transition-all hover:scale-105"
             data-stagger="2">
-            Book Online →
+            Chat With Us →
           </Link>
         </div>
       </div>
@@ -686,7 +686,7 @@ function FinalCTA() {
               background: "linear-gradient(135deg, #f97316 0%, #ef4444 100%)",
               boxShadow: "0 12px 40px rgba(239,68,68,0.6)",
             }}>
-            📞 {BOOKING_LABEL}
+            💬 {BOOKING_LABEL}
           </a>
           <Link href="/contact"
             className="reveal-from-right glass-card click-ripple flex items-center justify-center gap-3 px-10 py-5 rounded-2xl font-black text-xl text-white transition-all hover:scale-105">

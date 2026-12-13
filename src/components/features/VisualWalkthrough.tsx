@@ -117,11 +117,11 @@ export default function VisualWalkthrough({ screens, brandColor = "#1a73e8" }: P
           <div className="text-emerald-800">Talk to a real person — free, in under 15 minutes.</div>
         </div>
         <a
-          href="/book"
+          href="#chat"
           className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg px-6 py-3 rounded-xl whitespace-nowrap transition"
-          aria-label="book a session with Trini System for free help"
+          aria-label="chat with Trini System for free help"
         >
-          📞 Book online
+          💬 Chat with us
         </a>
       </div>
     </div>

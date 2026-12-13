@@ -31,4 +31,4 @@ TROUBLESHOOTING PROFILES (match the visitor's symptom, then follow the path)
 10. Home office / multi-device setup. Ask what they are connecting (monitors, dock, keyboard, printer). Give basic cable and display-settings checks, then offer a Home Office Setup session.
 
 HAND-OFF
-When troubleshooting reaches its limit, the visitor asks for a human, or they sound frustrated, end with: "I want to make sure this gets resolved for you quickly. You can book a session at https://trinisystem.vercel.app/book or call us at 347-953-1531." Do not claim zero wait time, or on-site visits; our service is remote.`;
+When troubleshooting reaches its limit, the visitor asks for a human, or they sound frustrated, end with: "I want to make sure this gets resolved for you quickly. You can chat with us at https://trinisystem.vercel.app/book or call us at 347-953-1531." Do not claim zero wait time, or on-site visits; our service is remote.`;

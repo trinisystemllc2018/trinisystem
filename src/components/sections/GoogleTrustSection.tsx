@@ -246,7 +246,7 @@ export function GoogleReviewsSection() {
             href={BOOKING_HREF}
             className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold px-8 py-4 rounded-2xl shadow-brand hover:from-blue-700 hover:to-blue-800 transition-all"
           >
-            📞 {BOOKING_LABEL} — Join Our Happy Customers
+            💬 {BOOKING_LABEL} — Join Our Happy Customers
           </a>
         </div>
       </div>

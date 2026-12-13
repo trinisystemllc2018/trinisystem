@@ -90,7 +90,7 @@ export function Footer() {
               href={BOOKING_HREF}
               className="font-bold px-6 py-3.5 rounded-2xl transition-transform hover:scale-[1.03] shadow-lg" style={{ background: "var(--surface-solid)", color: "var(--primary)" }}
             >
-              📞 {BOOKING_LABEL}
+              💬 {BOOKING_LABEL}
             </a>
             <a
               href={`tel:${PHONE_TEL}`}
@@ -102,7 +102,7 @@ export function Footer() {
               href="/contact"
               className="font-bold px-6 py-3.5 rounded-2xl transition-transform hover:scale-[1.03]" style={{ background: "rgba(0,0,0,0.25)", color: "#fff", border: "1px solid rgba(255,255,255,0.35)" }}
             >
-              Book Online →
+              Chat With Us →
             </Link>
           </div>
         </div>
@@ -131,7 +131,7 @@ export function Footer() {
             {/* NAP — critical for local SEO, must match Google Business exactly */}
             <address className="not-italic mb-4 space-y-1">
               <a href={BOOKING_HREF} className="text-xl font-bold transition-colors flex items-center gap-2">
-                📞 {BOOKING_LABEL}
+                💬 {BOOKING_LABEL}
               </a>
               <p className="text-xs t-faint">52-09 99th St Apt 8S, Corona, NY 11368</p>
               <p className="text-xs t-faint">Available 24/7 · Remote & On-Site</p>

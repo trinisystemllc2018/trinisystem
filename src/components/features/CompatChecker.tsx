@@ -255,9 +255,9 @@ const DEVICE_DB: Record<string, DeviceResult> = {
     brand: "Windows", model: "Computer Won't Turn On", type: "pc",
     drivers: ["Remote Diagnosis Available"],
     issues: ["Black screen", "Power light off", "Beeping sounds", "Restart loop", "No display"],
-    seniorTip: "💡 Don't panic. Most 'won't turn on' issues are power-related and fixable without any repair shop visit. Book a session first.",
+    seniorTip: "💡 Don't panic. Most 'won't turn on' issues are power-related and fixable without any repair shop visit. Chat with us first.",
     guideUrl: BOOKING_HREF,
-    setupSteps: ["Check power cable is firmly plugged in", "Try a different power outlet", "Hold power button 10 seconds to force restart", "If black screen but running: book a session for display fix"],
+    setupSteps: ["Check power cable is firmly plugged in", "Try a different power outlet", "Hold power button 10 seconds to force restart", "If black screen but running: chat with us for display fix"],
   },
   "hp laptop slow": {
     brand: "HP", model: "HP Laptop Running Slow", type: "laptop",
@@ -437,11 +437,11 @@ export function DeviceCompatChecker() {
                 <div className="bg-amber-50 border-2 border-amber-200 rounded-3xl p-8 text-center">
                   <div className="text-5xl mb-3">🤔</div>
                   <h3 className="font-black text-gray-900 text-xl mb-2">Device Not Found — But We Can Still Help!</h3>
-                  <p className="text-gray-600 mb-2 max-w-lg mx-auto">Our technicians know every printer, GPS and computer brand sold in the USA. Just book a session.</p>
+                  <p className="text-gray-600 mb-2 max-w-lg mx-auto">Our technicians know every printer, GPS and computer brand sold in the USA. Just chat with us.</p>
                   <p className="text-gray-500 text-sm mb-6">Try typing just the brand (e.g. &quot;HP&quot; or &quot;Canon&quot;) or a symptom (e.g. &quot;printer offline&quot;).</p>
                   <div className="flex flex-col sm:flex-row gap-3 justify-center">
                     <a href={BOOKING_HREF} className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold px-8 py-4 rounded-2xl shadow-brand text-lg">
-                      📞 {BOOKING_LABEL} — Free Help
+                      💬 {BOOKING_LABEL} — Free Help
                     </a>
                     <button onClick={() => { setQuery(""); setResult(null); }}
                       className="inline-flex items-center gap-2 bg-white text-gray-700 font-semibold px-8 py-4 rounded-2xl border-2 border-gray-200">
@@ -584,7 +584,7 @@ export function OneClickHelpMode() {
               </div>
               <a href={BOOKING_HREF}
                 className="flex items-center gap-3 bg-gray-900 text-white text-2xl font-black px-10 py-5 rounded-3xl shadow-xl hover:bg-gray-800 transition-colors">
-                📅 {BOOKING_LABEL}
+                💬 {BOOKING_LABEL}
               </a>
             </>
           )}
@@ -611,7 +611,7 @@ export function OneClickHelpMode() {
               </div>
               <a href={BOOKING_HREF}
                 className="flex items-center gap-3 bg-gray-900 text-white text-2xl font-black px-10 py-5 rounded-3xl shadow-xl hover:bg-gray-800">
-                📅 {BOOKING_LABEL}
+                💬 {BOOKING_LABEL}
               </a>
             </>
           )}

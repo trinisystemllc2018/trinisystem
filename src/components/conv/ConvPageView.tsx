@@ -38,7 +38,7 @@ export function ConvPageView({ slug }: { slug: string }) {
           <h1 className="text-3xl md:text-5xl font-black leading-tight mb-4">{d.h1}</h1>
           <p className="text-lg text-[var(--text-muted)] max-w-2xl mx-auto mb-7">{d.sub}</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link href={BOOKING_HREF} className="rounded-2xl px-8 py-4 font-black text-lg" style={ctaStyle}>📞 Book Online — No Fix = No Fee</Link>
+            <Link href={BOOKING_HREF} className="rounded-2xl px-8 py-4 font-black text-lg" style={ctaStyle}>💬 Chat With Us — No Fix = No Fee</Link>
             <a href="#check" className={`${card} rounded-2xl px-8 py-4 font-black text-lg`}>✅ Free 60-second check</a>
           </div>
           <ul className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto text-sm">
@@ -92,7 +92,7 @@ export function ConvPageView({ slug }: { slug: string }) {
           <section className="mb-12">
             <h2 className="text-2xl md:text-3xl font-black mb-5">How it works</h2>
             <ol className="grid md:grid-cols-3 gap-3">
-              {[["Book online", "Pick a time or start now. Tell us your model and the problem."], ["We connect remotely", "You watch while we fix it. We never ask for your passwords."], ["Pay only if fixed", "From $49. If we can’t fix it, you don’t pay."]].map(([t, b], i) => (
+              {[["Chat with us", "Pick a time or start now. Tell us your model and the problem."], ["We connect remotely", "You watch while we fix it. We never ask for your passwords."], ["Pay only if fixed", "From $49. If we can’t fix it, you don’t pay."]].map(([t, b], i) => (
                 <li key={t} className={`${card} p-4`}><span className="w-8 h-8 rounded-full grid place-items-center font-black text-sm mb-2" style={ctaStyle}>{i + 1}</span><h3 className="font-black">{t}</h3><p className="text-sm text-[var(--text-muted)] mt-1">{b}</p></li>
               ))}
             </ol>
@@ -102,7 +102,7 @@ export function ConvPageView({ slug }: { slug: string }) {
           <section className="rounded-3xl p-8 text-center mb-12" style={ctaStyle}>
             <h2 className="text-2xl font-black mb-2">{d.readyHeading ?? `Ready to get your ${d.brand.toLowerCase()} working?`}</h2>
             <p className="opacity-90 mb-5">Remote service for all 50 states · From $49 · No fix = no fee</p>
-            <Link href={BOOKING_HREF} className="inline-block bg-white text-black rounded-2xl px-8 py-4 font-black">Book Online →</Link>
+            <Link href={BOOKING_HREF} className="inline-block bg-white text-black rounded-2xl px-8 py-4 font-black">Chat With Us →</Link>
           </section>
 
           {/* FAQ */}
@@ -129,7 +129,7 @@ export function ConvPageView({ slug }: { slug: string }) {
 
         {/* Sticky mobile CTA */}
         <div className="md:hidden fixed bottom-0 inset-x-0 z-40 p-3 border-t border-[var(--border)] bg-[var(--surface-solid)]">
-          <Link href={BOOKING_HREF} className="block text-center rounded-xl py-3.5 font-black" style={ctaStyle}>📞 Book Online · From $49 · No Fix = No Fee</Link>
+          <Link href={BOOKING_HREF} className="block text-center rounded-xl py-3.5 font-black" style={ctaStyle}>💬 Chat With Us · From $49 · No Fix = No Fee</Link>
         </div>
       </article>
     </>

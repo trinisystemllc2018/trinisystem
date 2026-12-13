@@ -119,8 +119,8 @@ export function HelpPageView({ data: d }: { data: HelpPage }) {
 
         <section className={`${card} p-6 text-center mb-10`}>
           <h2 className="text-xl font-black mb-2">Rather have someone do it with you?</h2>
-          <p className="text-sm text-[var(--text-muted)] mb-4">Book a remote session and a technician walks through it while you watch.</p>
-          <Link href="/book" className="inline-block rounded-xl px-6 py-3 font-black" style={{ background: "linear-gradient(135deg,var(--primary),var(--primary-2))", color: "var(--on-primary)" }}>Book Online</Link>
+          <p className="text-sm text-[var(--text-muted)] mb-4">Chat with us and a technician walks through it while you watch.</p>
+          <Link href="#chat" className="inline-block rounded-xl px-6 py-3 font-black" style={{ background: "linear-gradient(135deg,var(--primary),var(--primary-2))", color: "var(--on-primary)" }}>Chat With Us</Link>
         </section>
 
         {d.related.length > 0 && (

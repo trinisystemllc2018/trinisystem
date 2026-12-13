@@ -165,7 +165,7 @@ function WhyFollowSection() {
     <div className="mt-14 bg-gradient-to-br from-blue-50 to-sky-50 rounded-3xl border border-blue-100 p-8">
       <div className="text-center mb-8">
         <h3 className="text-2xl font-black text-gray-900 mb-2">Why Follow Trini System on Social Media?</h3>
-        <p className="text-gray-600">Our social content fixes problems before you even need to book a session.</p>
+        <p className="text-gray-600">Our social content fixes problems before you even need to chat with us.</p>
       </div>
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {reasons.map((r, i) => (
@@ -242,7 +242,7 @@ export function SocialProofSection() {
             <span className="block text-gradient"> Before You Even Call</span>
           </h2>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-            We post free printer repair guides, PC tips, and Garmin tutorials daily across all platforms. Follow us for instant help — and book a session when you need a real technician.
+            We post free printer repair guides, PC tips, and Garmin tutorials daily across all platforms. Follow us for instant help — and chat with us when you need a real technician.
           </p>
         </motion.div>
 
@@ -263,7 +263,7 @@ export function SocialProofSection() {
             href={BOOKING_HREF}
             className="inline-flex items-center gap-3 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-black text-xl px-10 py-5 rounded-2xl shadow-brand transition-all"
           >
-            📞 {BOOKING_LABEL} — Available 24/7
+            💬 {BOOKING_LABEL} — Available 24/7
           </a>
         </div>
       </div>

@@ -70,7 +70,7 @@ const FIXES: Record<string, Fix> = {
       { icon: "🔄", title: "Power on with Stop held", detail: "Plug in the printer. Hold the Stop/Reset button while pressing Power. Release both when the printer starts up. This triggers a maintenance reset." },
       { icon: "💻", title: "Run Canon My Printer tool", detail: "Download 'Canon My Printer' from usa.canon.com/support. Run Maintenance → Head Cleaning → Nozzle Check." },
     ],
-    cta: { label: "📞 Canon B200 Specialist — Book Now", href: BOOKING_HREF },
+    cta: { label: "💬 Canon B200 Specialist — Chat Now", href: BOOKING_HREF },
     ctaSecondary: { label: "Canon Repair Page →", href: "/canon-printer-repair" },
   },
   canon_wifi: {
@@ -133,7 +133,7 @@ const FIXES: Record<string, Fix> = {
       { icon: "🚀", title: "Disable startup programs", detail: "In TriniCleaner, go to Startup Manager. Disable programs you don't need at startup (common: Teams, Spotify, OneDrive, Adobe). This alone can cut boot time in half." },
     ],
     cta: { label: "⬇ Download TriniCleaner — Free", href: DOWNLOAD_URL },
-    ctaSecondary: { label: "Still slow? Book a session →", href: BOOKING_HREF },
+    ctaSecondary: { label: "Still slow? Chat with us →", href: BOOKING_HREF },
   },
   pc_crash: {
     title: "PC Blue Screen / Crashing Fix",
@@ -155,10 +155,10 @@ const FIXES: Record<string, Fix> = {
     steps: [
       { icon: "🚫", title: "Stop what you're doing immediately", detail: "Do NOT enter any passwords, credit card numbers, or banking information on the affected computer until it's been cleaned." },
       { icon: "📵", title: "Disconnect from the internet if possible", detail: "Unplug your ethernet cable or turn off WiFi. This prevents malware from sending data or downloading more malicious files." },
-      { icon: "📞", title: "Book a session — virus removal starts same day", detail: "Our technicians connect remotely, run Malwarebytes + Windows Defender full scans, and remove all threats while you watch." },
+      { icon: "📞", title: "Chat with us — virus removal starts same day", detail: "Our technicians connect remotely, run Malwarebytes + Windows Defender full scans, and remove all threats while you watch." },
       { icon: "🔒", title: "Change passwords after cleaning", detail: "Once the computer is clean, change your email, banking, and important passwords from a clean device first." },
     ],
-    cta: { label: "📅 Book Now — Urgent Virus Help", href: BOOKING_HREF },
+    cta: { label: "💬 Chat Now — Urgent Virus Help", href: BOOKING_HREF },
     ctaSecondary: { label: "Learn About Virus Removal →", href: "/virus-removal" },
   },
   virus_popup: {
@@ -169,9 +169,9 @@ const FIXES: Record<string, Fix> = {
       { icon: "❌", title: "Do NOT call the number shown", detail: "The pop-up phone number is a scam. Calling it gives criminals access to your PC and may result in charges of hundreds of dollars." },
       { icon: "💪", title: "Force-close your browser", detail: "Press Ctrl+Alt+Delete → Task Manager → find your browser → End Task. If the pop-up won't close, hold the Power button for 5 seconds to force shutdown." },
       { icon: "🔍", title: "Run Malwarebytes free scan", detail: "Download Malwarebytes from malwarebytes.com (free version). Run a full scan. It will identify and remove any adware that triggered the pop-up." },
-      { icon: "📞", title: "Already called? Contact us immediately", detail: "If you already called the scam number and gave them access, book a session with Trini System right away. We will secure your PC and undo any changes they made." },
+      { icon: "📞", title: "Already called? Contact us immediately", detail: "If you already called the scam number and gave them access, chat with Trini System right away. We will secure your PC and undo any changes they made." },
     ],
-    cta: { label: "📅 Already Scammed? Book Now", href: BOOKING_HREF },
+    cta: { label: "💬 Already Scammed? Chat Now", href: BOOKING_HREF },
     ctaSecondary: { label: "Virus Removal Page →", href: "/virus-removal" },
   },
   gps_update: {
@@ -836,7 +836,7 @@ export function TechER({ brandFilter, pageTrending, category }: TechERProps) {
             </div>
 
             <p className="text-center text-sm text-gray-500">
-              Or book a session: <a href={BOOKING_HREF} className="text-blue-600 font-bold hover:underline">{BOOKING_LABEL}</a> — 24/7 · No fix = no fee
+              Or chat with us: <a href={BOOKING_HREF} className="text-blue-600 font-bold hover:underline">{BOOKING_LABEL}</a> — 24/7 · No fix = no fee
             </p>
           </motion.div>
         )}

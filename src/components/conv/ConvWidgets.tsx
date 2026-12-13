@@ -31,7 +31,7 @@ export function Triage({ items, brand }: { items: { label: string; remote: boole
           <p className="text-sm text-[var(--text-muted)] mt-1">
             {hw ? "Some symptoms point to a worn part. We’ll check in a few minutes and tell you honestly; if it needs a technician on site you pay nothing." : "These are software, network or settings problems. Most are fixed in one session while you watch."}
           </p>
-          <Link href={BOOKING_HREF} className="inline-block mt-3 rounded-xl px-5 py-3 font-black text-sm" style={cta}>Book Online — No Fix = No Fee →</Link>
+          <Link href={BOOKING_HREF} className="inline-block mt-3 rounded-xl px-5 py-3 font-black text-sm" style={cta}>Chat With Us — No Fix = No Fee →</Link>
         </div>
       )}
     </div>

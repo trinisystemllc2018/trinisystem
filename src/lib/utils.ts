@@ -6,8 +6,8 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 /** Visitors reach us through the booking assistant (no public phone number). */
-export const BOOKING_HREF = "/book";
-export const BOOKING_LABEL = "Book Online";
+export const BOOKING_HREF = "#chat";
+export const BOOKING_LABEL = "Chat With Us";
 export const CONTACT_EMAIL = "trinisystemllc@gmail.com";
 export const DOWNLOAD_URL =
   "https://github.com/trinisystemllc2018/trini-system-app/releases/download/v1.0.0/TriniCleaner_Setup.exe";
@@ -172,7 +172,7 @@ export const SERVICES = [
   {
     icon: "📞",
     title: "HP Printer Service & Support",
-    description: "Independent HP printer service — remote support. Book online, $49 flat.",
+    description: "Independent HP printer service — remote support. Chat with us, $49 flat.",
     href: "/hp-printer-service",
     color: "blue",
     popular: false,

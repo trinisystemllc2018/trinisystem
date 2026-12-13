@@ -393,7 +393,7 @@ export default function PremiumServicePage(props: PremiumServicePageProps) {
               Start Free Diagnosis →
             </a>
             <a href={BOOKING_HREF} className={`flex items-center justify-center gap-2 ${a.bg} hover:opacity-90 text-white font-bold text-base px-10 py-5 rounded-2xl transition-all border border-white/10`}>
-              📞 {BOOKING_LABEL}
+              💬 {BOOKING_LABEL}
             </a>
           </motion.div>
 
@@ -674,7 +674,7 @@ export default function PremiumServicePage(props: PremiumServicePageProps) {
                           <div className="flex flex-col sm:flex-row gap-3 justify-center">
                             <a href={BOOKING_HREF}
                               className="flex items-center justify-center gap-2 bg-white text-gray-900 font-black text-lg px-10 py-5 rounded-2xl shadow-2xl"
-                            >📞 {BOOKING_LABEL} — Free Fix</a>
+                            >💬 {BOOKING_LABEL} — Free Fix</a>
                             <button onClick={resetWizard} className="text-white/50 text-sm font-bold hover:text-white/70 transition-colors py-3">
                               Try again →
                             </button>
