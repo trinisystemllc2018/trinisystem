@@ -134,7 +134,7 @@ function SeriesPage({ data, slug }: { data: GarminSeries; slug: string }) {
 
       <div className="bg-gradient-to-r from-blue-700 to-blue-600 text-white py-3 text-center text-sm font-semibold">
         🗺️ {data.name} Update Service ·{" "}
-        <a href="/book" className="underline font-bold hover:text-blue-200">Book online</a>{" "}
+        <a href="#chat" className="underline font-bold hover:text-blue-200">Chat with us</a>{" "}
         · From $49 · No Fix = No Fee
       </div>
 
@@ -183,14 +183,14 @@ function SeriesPage({ data, slug }: { data: GarminSeries; slug: string }) {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="/book"
+                href="#chat"
                 className="inline-flex items-center justify-center gap-2 text-white font-black py-5 px-8 rounded-2xl text-lg transition-all hover:scale-105"
                 style={{
                   background: "linear-gradient(135deg,#dc2626,#b91c1c)",
                   boxShadow: "0 4px 30px rgba(220,38,38,0.5)",
                 }}
               >
-                📅 Book Online
+                💬 Chat With Us
               </a>
               <a
                 href="#update-steps"
@@ -215,7 +215,7 @@ function SeriesPage({ data, slug }: { data: GarminSeries; slug: string }) {
             </h2>
             <p className="text-gray-500 max-w-2xl mx-auto">
               Every {data.name} model — current and legacy — supported. Don&apos;t see yours?{" "}
-              <a href="/book" className="text-blue-700 font-bold">Book a session.</a>
+              <a href="#chat" className="text-blue-700 font-bold">Chat with us.</a>
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -346,7 +346,7 @@ function SeriesPage({ data, slug }: { data: GarminSeries; slug: string }) {
           <div className="mt-8 p-5 rounded-2xl bg-blue-900/40 border border-blue-700/40 text-center">
             <p className="text-white font-bold mb-3">Stuck on any step?</p>
             <a
-              href="/book"
+              href="#chat"
               className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-black py-3 px-6 rounded-xl transition-colors"
             >
               📅 Book — We Update It for You · $49
@@ -502,14 +502,14 @@ function SeriesPage({ data, slug }: { data: GarminSeries; slug: string }) {
             {data.estimatedFixCost}
           </p>
           <a
-            href="/book"
+            href="#chat"
             className="inline-flex items-center justify-center gap-2 text-white font-black py-5 px-8 rounded-2xl text-lg transition-all hover:scale-105"
             style={{
               background: "linear-gradient(135deg,#dc2626,#b91c1c)",
               boxShadow: "0 4px 30px rgba(220,38,38,0.5)",
             }}
           >
-            📅 Book Online
+            💬 Chat With Us
           </a>
         </div>
       </section>
@@ -596,7 +596,7 @@ function ProblemPage({ data, slug }: { data: GarminProblemPage; slug: string }) 
 
       <div className={`${accentBg} text-white py-3 text-center text-sm font-semibold`}>
         🛠️ {data.problemTitle} — Fix Available ·{" "}
-        <a href="/book" className="underline font-bold hover:opacity-80">Book online</a>{" "}
+        <a href="#chat" className="underline font-bold hover:opacity-80">Chat with us</a>{" "}
         · From $49
       </div>
 
@@ -619,14 +619,14 @@ function ProblemPage({ data, slug }: { data: GarminProblemPage; slug: string }) 
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="/book"
+                href="#chat"
                 className="inline-flex items-center justify-center gap-2 text-white font-black py-5 px-8 rounded-2xl text-lg transition-all hover:scale-105"
                 style={{
                   background: "linear-gradient(135deg,#dc2626,#b91c1c)",
                   boxShadow: "0 4px 30px rgba(220,38,38,0.5)",
                 }}
               >
-                📅 Talk to a Tech — Book Online
+                💬 Talk to a Tech — Chat With Us
               </a>
               <a
                 href="#fix-sequence"
@@ -799,10 +799,10 @@ function ProblemPage({ data, slug }: { data: GarminProblemPage; slug: string }) 
           </h2>
           <p className="text-base text-amber-900 leading-relaxed mb-6">{data.whenToCallUs}</p>
           <a
-            href="/book"
+            href="#chat"
             className="inline-flex items-center gap-2 bg-amber-700 hover:bg-amber-800 text-white font-black py-3 px-6 rounded-xl transition-colors"
           >
-            📞 Book online — From $49
+            💬 Chat with us — From $49
           </a>
         </div>
       </section>
@@ -891,14 +891,14 @@ function ProblemPage({ data, slug }: { data: GarminProblemPage; slug: string }) 
             Remote service · From $49 · No fix = no fee
           </p>
           <a
-            href="/book"
+            href="#chat"
             className="inline-flex items-center justify-center gap-2 text-white font-black py-5 px-8 rounded-2xl text-lg transition-all hover:scale-105"
             style={{
               background: "linear-gradient(135deg,#dc2626,#b91c1c)",
               boxShadow: "0 4px 30px rgba(220,38,38,0.5)",
             }}
           >
-            📅 Book Online
+            💬 Chat With Us
           </a>
         </div>
       </section>

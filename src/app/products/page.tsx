@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import { DOWNLOAD_URL, BOOKING_HREF } from "@/lib/utils";
 import { DownloadAssistant } from "@/components/features/DownloadAssistant";
-import { LiveStatusDashboard } from "@/components/features/LiveStatusDashboard";
 import { StickyCTA } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "TriniCleaner — Free Windows PC Optimizer",
-  description: "Download TriniCleaner free — removes junk files, fixes registry errors, speeds up boot time. Works on Windows 7, 8, 10 and 11. Need help installing it? Book online.",
+  description: "Download TriniCleaner free — removes junk files, fixes registry errors, speeds up boot time. Works on Windows 7, 8, 10 and 11. Need help installing it? Chat with us.",
   alternates: { canonical: "https://trinisystem.vercel.app/products" },
   keywords: ["free computer cleaner", "make computer faster", "free PC optimizer", "Windows junk remover", "free registry cleaner", "TriniCleaner download"],
 };
@@ -85,7 +84,7 @@ function CompareTable() {
     { feature: "Browser Cache Clean", trini: "✓ All browsers", ccleaner: "✓",      clean: "✓",      geek: "✗" },
     { feature: "No Subscription",     trini: "✓ Forever free", ccleaner: "✗ $29/yr",clean: "✗ $40/yr",geek: "✗ $99–$299" },
     { feature: "Works Offline",       trini: "✓ Yes",          ccleaner: "✓",      clean: "✓",      geek: "✗ Needs visit" },
-    { feature: "Live Tech Support",   trini: "✓ Book a session",      ccleaner: "✗",      clean: "✗",      geek: "✓ Extra fee" },
+    { feature: "Live Tech Support",   trini: "✓ Chat with us",      ccleaner: "✗",      clean: "✗",      geek: "✓ Extra fee" },
     { feature: "Price",               trini: "$0 — Free",      ccleaner: "$29/year",clean: "$39/year",geek: "$99–$299" },
   ];
 
@@ -146,7 +145,6 @@ export default function ProductsPage() {
     <>
       <ProductHero />
       <DownloadAssistant />
-      <LiveStatusDashboard />
       <CompareTable />
       <StickyCTA />
     </>

@@ -4,7 +4,7 @@ import { StickyCTA } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Trini System vs Geek Squad — Compare 2026",
-  description: "Compare Trini System vs Geek Squad: price, wait time, remote vs in-store. Remote tech support from $49 — no appointment needed. Book online.",
+  description: "Compare Trini System vs Geek Squad: price, wait time, remote vs in-store. Remote tech support from $49 — no appointment needed. Chat with us.",
   alternates: { canonical: "https://trinisystem.vercel.app/comparison" },
   keywords: [
     "trini system vs geek squad","geek squad alternative","cheap tech support","geek squad price comparison",
@@ -13,8 +13,8 @@ export const metadata: Metadata = {
   ],
 };
 
-const BOOKING_HREF = "/book";
-const BOOKING_LABEL = "Book Online";
+const BOOKING_HREF = "#chat";
+const BOOKING_LABEL = "Chat With Us";
 
 const schemas = [
   {
@@ -118,7 +118,7 @@ export default function ComparisonPage() {
           </p>
           <a href={BOOKING_HREF}
             className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-black text-xl px-10 py-5 rounded-2xl shadow-lg hover:from-blue-700 hover:to-blue-800 transition-all">
-            📞 {BOOKING_LABEL} — Try Us Free First
+            💬 {BOOKING_LABEL} — Try Us Free First
           </a>
         </div>
       </section>
@@ -189,7 +189,7 @@ export default function ComparisonPage() {
           <div className="mt-10 text-center">
             <a href={BOOKING_HREF}
               className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-black text-xl px-10 py-5 rounded-2xl shadow-brand hover:from-blue-700 hover:to-blue-800 transition-all">
-              📞 {BOOKING_LABEL} — Get the Better Deal
+              💬 {BOOKING_LABEL} — Get the Better Deal
             </a>
             <p className="text-gray-500 text-sm mt-4">No fix = no fee · Remote · All 50 states · Est. 2016</p>
           </div>

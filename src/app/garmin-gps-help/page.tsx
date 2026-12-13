@@ -4,12 +4,12 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Garmin GPS Help — Update, Fix, Troubleshoot",
   description:
-    "Garmin GPS help for DriveSmart, Nuvi, eTrex, Forerunner, Fenix & more. Fix Express errors, satellite issues, map updates. Free guide. Book online.",
+    "Garmin GPS help for DriveSmart, Nuvi, eTrex, Forerunner, Fenix & more. Fix Express errors, satellite issues, map updates. Free guide. Chat with us.",
   alternates: { canonical: "https://trinisystem.vercel.app/garmin-gps-help" },
   openGraph: {
     title: "Garmin GPS Help — Update, Fix, Troubleshoot | Trini System",
     description:
-      "Free Garmin GPS help center. Update guides for every model + real-time issue fixes. Book online.",
+      "Free Garmin GPS help center. Update guides for every model + real-time issue fixes. Chat with us.",
     url: "https://trinisystem.vercel.app/garmin-gps-help",
     type: "website",
   },
@@ -162,7 +162,6 @@ const schemas = [
         postalCode: "11368",
         addressCountry: "US",
       },
-      aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "47", bestRating: "5" },
     },
     areaServed: { "@type": "Country", name: "United States" },
     serviceType: "Garmin GPS Repair & Update",
@@ -216,7 +215,7 @@ export default function GarminGPSHelpPage() {
       {/* Urgency Bar */}
       <div className="bg-gradient-to-r from-blue-700 to-blue-600 text-white py-3 text-center text-sm font-semibold">
         🗺️ Garmin GPS Help — All Models · 24/7 ·{" "}
-        <a href="/book" className="underline font-bold hover:text-blue-200">Book online</a>{" "}
+        <a href="#chat" className="underline font-bold hover:text-blue-200">Chat with us</a>{" "}
         · From $49
       </div>
 
@@ -272,14 +271,14 @@ export default function GarminGPSHelpPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="/book"
+                href="#chat"
                 className="inline-flex items-center justify-center gap-2 text-white font-black py-5 px-8 rounded-2xl text-lg transition-all hover:scale-105"
                 style={{
                   background: "linear-gradient(135deg,#dc2626,#b91c1c)",
                   boxShadow: "0 4px 30px rgba(220,38,38,0.5)",
                 }}
               >
-                📅 Talk to a Garmin Tech — Book Online
+                💬 Talk to a Garmin Tech — Chat With Us
               </a>
               <a
                 href="#categories"
@@ -529,14 +528,14 @@ export default function GarminGPSHelpPage() {
             Phone pickup under 5 min · From $49 · No fix = no fee · 24/7
           </p>
           <a
-            href="/book"
+            href="#chat"
             className="inline-flex items-center justify-center gap-2 text-white font-black py-5 px-8 rounded-2xl text-lg transition-all hover:scale-105"
             style={{
               background: "linear-gradient(135deg,#dc2626,#b91c1c)",
               boxShadow: "0 4px 30px rgba(220,38,38,0.5)",
             }}
           >
-            📅 Book Online
+            💬 Chat With Us
           </a>
         </div>
       </section>

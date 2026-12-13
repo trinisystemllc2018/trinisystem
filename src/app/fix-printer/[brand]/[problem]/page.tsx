@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   // Keep title compact - 50ish chars before " | Trini System" (16 char) suffix
   const title = `${brand.name} ${problem.title} — Fix It Fast`;
-  const description = `Fix ${brand.name} printer ${problem.title.toLowerCase()} fast. ${problem.summary.slice(0, 90)}... Book online free.`;
+  const description = `Fix ${brand.name} printer ${problem.title.toLowerCase()} fast. ${problem.summary.slice(0, 90)}... Chat with us.`;
   const url = `https://trinisystem.vercel.app/fix-printer/${params.brand}/${params.problem}`;
 
   return {
@@ -151,7 +151,7 @@ export default function FixPrinterPage({ params }: Props) {
           <p className="text-gray-300 text-sm mb-4">We fix {brand.name} printer {problem.title.toLowerCase()} remotely — usually in under 30 minutes. Free diagnosis, no fix = no fee.</p>
           <a href={BOOKING_HREF}
             className="inline-flex items-center gap-2 bg-white text-gray-900 font-black px-8 py-4 rounded-xl hover:bg-gray-100 transition-colors text-lg">
-            📞 {BOOKING_LABEL} — Free Fix
+            💬 {BOOKING_LABEL} — Free Fix
           </a>
         </div>
 

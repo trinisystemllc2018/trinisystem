@@ -4,7 +4,7 @@ import { StickyCTA } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Free Downloads — TriniCleaner PC Optimizer",
-  description: "Download TriniCleaner free — Windows PC optimizer that removes junk files, fixes registry errors, and speeds up your computer. Need a hand? Book online.",
+  description: "Download TriniCleaner free — Windows PC optimizer that removes junk files, fixes registry errors, and speeds up your computer. Need a hand? Chat with us.",
   alternates: { canonical: "https://trinisystem.vercel.app/downloads" },
 };
 

@@ -4,7 +4,7 @@ import { StickyCTA } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Reparación de Impresoras — HP, Canon, Epson",
-  description: "Reparación de impresoras HP, Canon, Epson, Brother. Servicio técnico remoto en español. Errores de tinta, configuración WiFi. Reserve en línea.",
+  description: "Reparación de impresoras HP, Canon, Epson, Brother. Servicio técnico remoto en español. Errores de tinta, configuración WiFi. Chatee con nosotros.",
   alternates: { canonical: "https://trinisystem.vercel.app/reparacion-impresoras" },
   keywords: [
     "reparacion de impresoras cerca de mi","impresoras epson","impresoras hp","impresoras canon",
@@ -48,7 +48,7 @@ const schemas = [
       {
         "@type": "Question",
         "name": "¿Ofrecen soporte técnico en español?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trini System ofrece soporte técnico remoto completamente en español para impresoras HP, Canon, Epson y Brother, así como para computadoras lentas, eliminación de virus y actualizaciones de GPS Garmin. Reserve en línea." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trini System ofrece soporte técnico remoto completamente en español para impresoras HP, Canon, Epson y Brother, así como para computadoras lentas, eliminación de virus y actualizaciones de GPS Garmin. Chatee con nosotros." }
       },
     ],
   },
@@ -72,7 +72,7 @@ export default function ReparacionImprisorasPage() {
       ))}
       <div className="bg-orange-600 text-white py-3 text-center text-sm font-semibold">
         🇪🇸 Soporte en Español — Servicio Remoto, Los 50 Estados ·{" "}
-        <a href="/book" className="underline font-bold">Reserve en línea</a>
+        <a href="#chat" className="underline font-bold">Chatee con nosotros</a>
       </div>
       {/* Spanish intro section */}
       <section className="py-10 bg-gradient-to-b from-orange-50 to-white border-b border-orange-100">
@@ -88,9 +88,9 @@ export default function ReparacionImprisorasPage() {
             Reparamos impresoras HP, Canon, Epson y Brother de forma remota — sin salir de su casa. Servicio disponible en los 50 estados de EE.UU. <strong>Sin solución = sin pago.</strong>
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href="/book"
+            <a href="#chat"
               className="flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-black text-lg px-8 py-4 rounded-2xl shadow-lg transition-all">
-              📞 Reserve en línea
+              💬 Chatee con nosotros
             </a>
           </div>
         </div>

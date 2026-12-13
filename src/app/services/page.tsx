@@ -5,7 +5,7 @@ import { StickyCTA } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Tech Services — HP, Canon, Epson, Brother Repair",
-  description: "Expert remote printer repair for HP, Canon, Epson, Brother. PC repair, GPS updates, virus removal. From $49. All 50 states. Book online.",
+  description: "Expert remote printer repair for HP, Canon, Epson, Brother. PC repair, GPS updates, virus removal. From $49. All 50 states. Chat with us.",
   alternates: { canonical: "https://trinisystem.vercel.app/services" },
   keywords: ["HP printer repair", "Canon printer support", "Epson printer fix", "Brother printer setup", "printer offline fix", "tech support USA"],
 };
@@ -28,7 +28,7 @@ function ServicesHero() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a href={BOOKING_HREF} className="flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold text-lg px-7 py-4 rounded-2xl shadow-brand hover:from-blue-700 hover:to-blue-800 transition-all">
-                📞 {BOOKING_LABEL} — Available Now
+                💬 {BOOKING_LABEL} — Available Now
               </a>
               <Link href="/tools" className="flex items-center justify-center gap-2 bg-white text-gray-700 font-semibold text-lg px-7 py-4 rounded-2xl border-2 border-gray-200 hover:border-gray-300 transition-all">
                 Try Free Tools →

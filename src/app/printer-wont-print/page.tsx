@@ -9,7 +9,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Printer Won't Print — Fix Any Brand in Minutes",
   description:
-    "Printer not printing? Fix HP, Canon, Epson, Brother — clear print queue, restart spooler, update drivers. Free guide + expert remote help. Book online.",
+    "Printer not printing? Fix HP, Canon, Epson, Brother — clear print queue, restart spooler, update drivers. Free guide + expert remote help. Chat with us.",
   keywords: [
     "printer wont print","printer not printing","printer won't print anything",
     "my printer won't print","printer not working","why won't my printer print",
@@ -62,7 +62,7 @@ const schemas = [
       {
         "@type": "Question",
         name: "Printer is online but still won't print — what do I do?",
-        acceptedAnswer: { "@type": "Answer", text: "If the printer shows Online but won't print: 1) Check it has paper and ink. 2) Clear the print queue. 3) Restart Print Spooler. 4) Make sure it's set as default printer. 5) Print a test page from the printer itself (not from Windows) — if the test page prints, the issue is Windows-side. book a session with Trini System for a free diagnosis." },
+        acceptedAnswer: { "@type": "Answer", text: "If the printer shows Online but won't print: 1) Check it has paper and ink. 2) Clear the print queue. 3) Restart Print Spooler. 4) Make sure it's set as default printer. 5) Print a test page from the printer itself (not from Windows) — if the test page prints, the issue is Windows-side. chat with Trini System for a free diagnosis." },
       },
     ],
   },
@@ -125,7 +125,7 @@ export default function PrinterWontPrintPage() {
             <a href={BOOKING_HREF}
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
               style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)", boxShadow: "0 0 30px rgba(249,115,22,0.4)" }}>
-              📞 {BOOKING_LABEL} — Book Free
+              💬 {BOOKING_LABEL}
             </a>
             <a href="#fix-steps"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-white"

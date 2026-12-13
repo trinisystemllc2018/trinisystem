@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const model = GARMIN_MODELS[params.model as GarminKey];
   if (!model) return {};
   const title = `Garmin ${model.name} Map Update Guide`;
-  const description = `Update maps on Garmin ${model.name} step-by-step with Garmin Express. Free guide. Book online — we update your GPS remotely.`;
+  const description = `Update maps on Garmin ${model.name} step-by-step with Garmin Express. Free guide. Chat with us — we update your GPS remotely.`;
   const url = `https://trinisystem.vercel.app/garmin-update/${params.model}`;
   return {
     title,
@@ -111,7 +111,7 @@ export default function GarminUpdatePage({ params }: Props) {
           <p className="text-gray-300 text-sm mb-4">We update Garmin GPS devices remotely while you watch — every model, including {model.name}. Free diagnosis.</p>
           <a href={BOOKING_HREF}
             className="inline-flex items-center gap-2 bg-white text-gray-900 font-black px-8 py-4 rounded-xl text-lg hover:bg-gray-100 transition-colors">
-            📞 {BOOKING_LABEL}
+            💬 {BOOKING_LABEL}
           </a>
         </div>
 

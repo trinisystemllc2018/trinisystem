@@ -78,7 +78,7 @@ const ERROR_DB: Record<string, Record<string, {
         { step: "Hard power reset", detail: "Hold power button for 30 seconds while unplugged. Plug back in while still holding button, then release." },
         { step: "Print head cleaning", detail: "On printer: Menu → Maintenance → Head Cleaning. Run 2 full cycles." },
         { step: "Reset to factory defaults", detail: "Menu → Setup → Restore Default Settings. Note: this clears WiFi settings." },
-        { step: "book a session with Trini System", detail: "0x97 often requires a hardware reset sequence that must be performed remotely by a technician. Book online." },
+        { step: "chat with Trini System", detail: "0x97 often requires a hardware reset sequence that must be performed remotely by a technician. Chat with us." },
       ],
       severity: "high",
       successRate: 72,
@@ -169,13 +169,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!errorData) {
     return {
       title: `${brandName} Error ${code} Fix`,
-      description: `Fix ${brandName} printer error code ${code}. Expert remote repair. Book online.`,
+      description: `Fix ${brandName} printer error code ${code}. Expert remote repair. Chat with us.`,
     };
   }
 
   return {
     title: `${errorData.title} | Trini System`,
-    description: `${errorData.meaning} ${errorData.fixes[0].detail.substring(0, 80)}... Expert remote fix. Book online.`,
+    description: `${errorData.meaning} ${errorData.fixes[0].detail.substring(0, 80)}... Expert remote fix. Chat with us.`,
     alternates: { canonical: `${BASE}/error-code/${brand}/${code}` },
     keywords: [
       `${brandName.toLowerCase()} error ${code}`,
@@ -250,7 +250,7 @@ export default function ErrorCodePage({ params }: Props) {
             <a href={BOOKING_HREF}
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
               style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)", boxShadow: "0 0 30px rgba(249,115,22,0.4)" }}>
-              📞 {BOOKING_LABEL} — Fix It Now
+              💬 {BOOKING_LABEL} — Fix It Now
             </a>
           </div>
         </div>
@@ -309,7 +309,7 @@ export default function ErrorCodePage({ params }: Props) {
                 <a href={BOOKING_HREF}
                   className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
                   style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)" }}>
-                  📞 {BOOKING_LABEL} — Free Diagnosis
+                  💬 {BOOKING_LABEL} — Free Diagnosis
                 </a>
               </div>
             </div>
@@ -321,15 +321,15 @@ export default function ErrorCodePage({ params }: Props) {
           <div className="max-w-3xl mx-auto text-center">
             <div className="text-5xl mb-6">🔍</div>
             <h2 className="text-2xl font-black text-white mb-4">
-              We fix {brandName} error code {code.toUpperCase()} — book a session
+              We fix {brandName} error code {code.toUpperCase()} — chat with us
             </h2>
             <p className="text-white/60 text-lg mb-8">
-              Our technicians have seen every {brandName} error code. Book a session free and we&apos;ll diagnose it in under 5 minutes.
+              Our technicians have seen every {brandName} error code. Chat with us and we&apos;ll diagnose it in under 5 minutes.
             </p>
             <a href={BOOKING_HREF}
               className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
               style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)" }}>
-              📞 {BOOKING_LABEL} — Free Diagnosis
+              💬 {BOOKING_LABEL} — Free Diagnosis
             </a>
           </div>
         </section>

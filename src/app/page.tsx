@@ -3,9 +3,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { BOOKING_LABEL, BOOKING_HREF } from "@/lib/utils";
 import { HeroSearchIsland } from "@/components/sections/HeroSearchIsland";
-import { SplineHeroBackground } from "@/components/sections/SplineHeroBackground";
 import { ScrollRevealClient } from "@/components/sections/ScrollRevealClient";
-import { LiveStatusStrip } from "@/components/sections/LiveStatusStrip";
 import { SectionSkeleton, GridSkeleton } from "@/components/ui/Skeletons";
 
 /* ════════════════════════════════════════════════════════════════
@@ -42,6 +40,8 @@ const SERVICES = [
 ];
 
 
+export const metadata = { alternates: { canonical: "https://trinisystem.vercel.app" } };
+
 const HOME_FAQS = [
   {
     q: "Who can fix my printer remotely online?",
@@ -53,7 +53,7 @@ const HOME_FAQS = [
   },
   {
     q: "How does remote computer and printer help work?",
-    a: "You book online, we connect to your computer with a one-time session while you watch, fix the problem, and disconnect when we are done. We never ask for your passwords. Remote help covers software, drivers, network settings, viruses and slow PCs. It cannot repair broken hardware.",
+    a: "You chat with us, we connect to your computer with a one-time session while you watch, fix the problem, and disconnect when we are done. We never ask for your passwords. Remote help covers software, drivers, network settings, viruses and slow PCs. It cannot repair broken hardware.",
   },
   {
     q: "How fast is remote support and is the diagnosis free?",
@@ -72,20 +72,10 @@ const HOME_FAQS = [
 const TRUST_STATS = [
   { val: "4.9★", label: "Google Rating",  color: "#fb923c" },
   { val: "47",   label: "5-Star Reviews", color: "#10b981" },
-  { val: "20+",  label: "Years Exp.",     color: "#3b82f6" },
+  { val: "2016", label: "Serving Since",     color: "#3b82f6" },
   { val: "50",   label: "US States",      color: "#8b5cf6" },
 ];
 
-const TICKER_ITEMS = [
-  "⭐ 4.9 Google Rating",
-  "🛡️ No Fix = No Fee",
-  "🌎 All 50 US States",
-  "💬 24/7 Booking Assistant",
-  "🔒 Never Asks Passwords",
-  "⚡ Under 15 Min Response",
-  "👴 Senior-Friendly",
-  "💰 50% Less Than Geek Squad",
-];
 
 
 const HOME_FAQ_LD = {
@@ -111,17 +101,8 @@ export default function Home() {
 
         {/* Interactive 3D scene — lazy-loaded client-side, never blocks LCP.
             See SplineHeroBackground.tsx to swap in your own Spline design. */}
-        <SplineHeroBackground />
 
         <div className="relative z-10 flex-1 flex flex-col justify-center max-w-6xl mx-auto w-full px-4 pt-10 pb-16">
-
-          {/* Live status badge */}
-          <div className="animate-fade-up flex justify-center mb-8">
-            <div className="glass-card inline-flex items-center gap-3 rounded-full px-5 py-2.5 text-xs font-mono tracking-widest uppercase">
-              <span className="pulse-dot" aria-hidden="true" />
-              <span className="t-muted">Booking assistant online · {BOOKING_LABEL}</span>
-            </div>
-          </div>
 
           {/* Main headline — LCP element. No animation delay on the critical text. */}
           <div className="text-center mb-6">
@@ -146,7 +127,7 @@ export default function Home() {
                 <span className="hidden md:block animate-ping absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-75" />
                 <span className="relative inline-flex rounded-full h-3 w-3 bg-red-500" />
               </span>
-              📞 {BOOKING_LABEL} — Book Free
+              💬 {BOOKING_LABEL}
             </a>
             <Link href="/how-to"
               className="glass-card touch-target flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg t-text transition-all hover:scale-105 active:scale-95 hover:bg-white/10">
@@ -176,17 +157,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ══ TRUST TICKER — pure CSS marquee ══════════════════════ */}
-      <div className="overflow-hidden py-3 border-y border-white/10" style={{ background: "rgba(249,115,22,0.08)" }}>
-        <div className="flex gap-10 whitespace-nowrap animate-marquee">
-          {[...TICKER_ITEMS, ...TICKER_ITEMS].map((item, i) => (
-            <span key={i} className="text-orange-300/80 font-mono text-xs tracking-widest uppercase shrink-0">
-              {item} <span className="text-orange-400/30 mx-3">·</span>
-            </span>
-          ))}
-        </div>
-      </div>
-
       {/* ══ SERVICES GRID — server-rendered, CSS-only 3D tilt ════ */}
       <section className="bg-section-dark py-20 px-4" aria-label="Services">
         <div className="max-w-6xl mx-auto">
@@ -200,7 +170,7 @@ export default function Home() {
               <span className="text-gradient-gold">for you today?</span>
             </h2>
             <p className="t-muted mt-4 text-lg max-w-xl mx-auto">
-              Hover any card to see details. Click to go straight to the guide or solution.
+              Choose your problem to see the fix.
             </p>
           </div>
 
@@ -235,7 +205,6 @@ export default function Home() {
       </section>
 
       {/* ══ Live status strip — streaming via Suspense ══ */}
-      <LiveStatusStrip />
 
       {/* ══ Below-fold sections — streamed via Suspense ══ */}
       <div className="cv-auto">
@@ -264,12 +233,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-
-      {/* ══ Hidden H1 for additional SEO context ══ */}
-      <div className="sr-only">
-        <h2>Trini System LLC — Senior-Friendly Tech Support USA</h2>
-        <p>Trini System LLC provides expert remote tech support for seniors across all 50 US states. We fix HP, Canon, Epson, and Brother printers, slow Windows computers, Garmin GPS devices, Gmail login problems, and Facebook account recovery. Free first call. Book online.</p>
-      </div>
 
       {/* Scroll reveal observer — runs at idle */}
       <ScrollRevealClient />

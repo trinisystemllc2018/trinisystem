@@ -9,7 +9,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "HP Printer Offline Fix — Works in 5 Minutes",
   description:
-    "HP printer showing offline? Fix it in minutes: restart spooler, clear offline flag, reinstall driver. Free guide + 24/7 expert help. Book online.",
+    "HP printer showing offline? Fix it in minutes: restart spooler, clear offline flag, reinstall driver. Free guide + 24/7 expert help. Chat with us.",
   keywords: [
     "hp printer offline","fix hp printer offline","hp printer says offline",
     "hp printer offline windows 10","hp printer offline windows 11",
@@ -68,12 +68,12 @@ const schemas = [
       {
         "@type": "Question",
         name: "My HP printer shows offline but is connected to WiFi — why?",
-        acceptedAnswer: { "@type": "Answer", text: "Windows lost the communication path even though the printer is on WiFi. Remove the HP printer from Printers & Scanners and re-add it. If that fails, book online — we fix this remotely in under 10 minutes." },
+        acceptedAnswer: { "@type": "Answer", text: "Windows lost the communication path even though the printer is on WiFi. Remove the HP printer from Printers & Scanners and re-add it. If that fails, chat with us — we fix this remotely in under 10 minutes." },
       },
       {
         "@type": "Question",
         name: "Is there a free tool to fix HP printer offline?",
-        acceptedAnswer: { "@type": "Answer", text: "Yes — HP Print and Scan Doctor (free at support.hp.com). Run it and it auto-fixes most HP offline errors. If it can't fix it, book a session with Trini System for free diagnosis." },
+        acceptedAnswer: { "@type": "Answer", text: "Yes — HP Print and Scan Doctor (free at support.hp.com). Run it and it auto-fixes most HP offline errors. If it can't fix it, chat with Trini System for free diagnosis." },
       },
     ],
   },
@@ -94,7 +94,7 @@ const STEPS = [
 
 const FAQS = [
   { q: "Why does my HP printer keep going offline?", a: "Most common causes: WiFi router IP address change (fix: restart router), Windows Print Spooler error (fix: restart the service in services.msc), or the 'Use Printer Offline' flag set accidentally. A router restart fixes 70% of cases in under 2 minutes." },
-  { q: "HP printer shows offline but IS connected to WiFi — why?", a: "The printer is on WiFi but Windows lost the communication path. This happens after Windows Updates or router changes. Remove the printer from Printers & Scanners and re-add it fresh. If that fails, book a session — we fix this in under 10 minutes remotely." },
+  { q: "HP printer shows offline but IS connected to WiFi — why?", a: "The printer is on WiFi but Windows lost the communication path. This happens after Windows Updates or router changes. Remove the printer from Printers & Scanners and re-add it fresh. If that fails, chat with us — we fix this in under 10 minutes remotely." },
   { q: "Is there a free HP tool to fix offline errors?", a: "Yes — HP Print and Scan Doctor (free at support.hp.com). It auto-detects and fixes most offline errors. If it can't fix it, book a free diagnosis with Trini System online." },
   { q: "How do I fix HP printer offline on Windows 11?", a: "Settings → Bluetooth & Devices → Printers & Scanners → click HP → More device and printer settings → right-click → See what's printing → Printer menu → uncheck 'Use Printer Offline'. Also restart Print Spooler in services.msc." },
 ];
@@ -128,7 +128,7 @@ export default function HPPrinterOfflinePage() {
             <a href={BOOKING_HREF}
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
               style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)", boxShadow: "0 0 30px rgba(249,115,22,0.4)" }}>
-              📞 {BOOKING_LABEL} — Free Help
+              💬 {BOOKING_LABEL} — Free Help
             </a>
             <a href="#fix-steps"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-white"
@@ -195,7 +195,7 @@ export default function HPPrinterOfflinePage() {
             <a href={BOOKING_HREF}
               className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
               style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)" }}>
-              📅 Book Free — {BOOKING_LABEL}
+              💬 {BOOKING_LABEL}
             </a>
             <div className="text-white/30 text-sm mt-3 font-mono">No fix = no charge · Remote · Under 15 min</div>
           </div>

@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import { SmartProblemFinder } from "@/components/features/SmartProblemFinder";
 import { PrinterSimulator } from "@/components/features/PrinterSimulator";
 import { DeviceCompatChecker, OneClickHelpMode } from "@/components/features/CompatChecker";
-import { LiveStatusDashboard } from "@/components/features/LiveStatusDashboard";
 import { StickyCTA } from "@/components/ui/Button";
 import Link from "next/link";
 import { TOOL_PAGES, ALL_TOOL_SLUGS } from "@/lib/help";
 
 export const metadata: Metadata = {
   title: "Free Tech Tools — Printer Setup & Diagnostics",
-  description: "Free interactive tools: Smart Problem Finder, Printer Setup Simulator, Device Compatibility Checker, and PC Cleaner Demo. Or skip the tools — book online.",
+  description: "Free interactive tools: Smart Problem Finder, Printer Setup Simulator, Device Compatibility Checker, and PC Cleaner Demo. Or skip the tools — chat with us.",
   alternates: { canonical: "https://trinisystem.vercel.app/tools" },
 };
 
@@ -57,7 +56,6 @@ export default function ToolsPage() {
       <PrinterSimulator />
 
       {/* Tool: Live Status Dashboard */}
-      <LiveStatusDashboard />
 
       <StickyCTA />
     </>

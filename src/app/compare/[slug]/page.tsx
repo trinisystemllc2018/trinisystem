@@ -72,7 +72,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `${brandA.name} vs ${brandB.name} Printer — Which to Buy 2026?`,
-    description: `${brandA.name} vs ${brandB.name} printer comparison: reliability, ink cost, repair ease, and which brand is right for you in 2026. Free expert advice — book online.`,
+    description: `${brandA.name} vs ${brandB.name} printer comparison: reliability, ink cost, repair ease, and which brand is right for you in 2026. Free expert advice — chat with us.`,
     alternates: { canonical: `${BASE}/compare/${params.slug}` },
     keywords: [
       `${a} vs ${b} printer`,
@@ -124,7 +124,7 @@ export default function ComparePage({ params }: Props) {
         name: `Which printer is easier to repair — ${brandA.name} or ${brandB.name}?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Both ${brandA.name} and ${brandB.name} printers can be repaired remotely by Trini System. ${brandA.name}: ${brandA.repairCost}. ${brandB.name}: ${brandB.repairCost}. Most issues with either brand are fixed remotely in under 20 minutes. Book online for free diagnosis.`,
+          text: `Both ${brandA.name} and ${brandB.name} printers can be repaired remotely by Trini System. ${brandA.name}: ${brandA.repairCost}. ${brandB.name}: ${brandB.repairCost}. Most issues with either brand are fixed remotely in under 20 minutes. Chat with us for free diagnosis.`,
         },
       },
     ],
@@ -232,7 +232,7 @@ export default function ComparePage({ params }: Props) {
             <a href={BOOKING_HREF}
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-lg text-black"
               style={{ background: "linear-gradient(135deg,#f59e0b,#fb923c)" }}>
-              📞 {BOOKING_LABEL}
+              💬 {BOOKING_LABEL}
             </a>
           </div>
           <div className="flex flex-wrap justify-center gap-4">

@@ -6,10 +6,8 @@ import "./animations.css";
 import "./home-light.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { CustomCursor } from "@/components/ui/CustomCursor";
 import { ScrollRevealProvider } from "@/components/ui/ScrollRevealProvider";
 import { ScrollUI } from "@/components/ui/ScrollUI";
-import { DeferredFloating } from "@/components/ui/DeferredFloating";
 
 // Self-host font — removes the render-blocking Google Fonts request
 const inter = Inter({
@@ -30,34 +28,17 @@ export const metadata: Metadata = {
     template: "%s | Trini System",
   },
   description:
-    "Printer offline? PC slow? GPS not updating? Real technicians fix HP, Canon, Epson & Brother printers remotely in minutes. Free diagnosis. Book online.",
-  keywords: [
-    "printer repair USA", "HP printer offline fix", "Canon printer not printing",
-    "Epson printer error", "Brother printer setup", "free computer cleaner",
-    "make computer faster", "Windows 11 slow", "virus removal", "tech support USA",
-    "HP DeskJet 4155e setup", "HP DeskJet 2755e setup", "Garmin GPS update",
-    "TriniCleaner", "Trini System LLC", "printer repair Corona NY",
-    "tech support Queens NY", "remote printer repair",
-  ],
+    "Printer offline? PC slow? GPS not updating? Real technicians fix HP, Canon, Epson & Brother printers remotely in minutes. Free diagnosis. Chat with us.",
   authors: [{ name: "Trini System LLC" }],
   creator: "Trini System LLC",
   publisher: "Trini System LLC",
   metadataBase: new URL(BASE_URL),
-  alternates: {
-    // Layout canonical is HOMEPAGE only — every child page MUST override this
-    // by setting its own `alternates.canonical` in its own metadata export.
-    canonical: BASE_URL,
-    languages: {
-      "en-US": BASE_URL,
-      "es-US": `${BASE_URL}/reparacion-impresoras`,
-    },
-  },
   openGraph: {
     type: "website",
     locale: "en_US",
     url: BASE_URL,
     title: "Trini System LLC — Printer Repair & PC Support USA",
-    description: "Expert printer repair & free PC optimizer. HP, Canon, Epson, Brother. All 50 US states. Book online.",
+    description: "Expert printer repair & free PC optimizer. HP, Canon, Epson, Brother. All 50 US states. Chat with us.",
     siteName: "Trini System LLC",
     images: [
       {
@@ -75,21 +56,6 @@ export const metadata: Metadata = {
     creator: "@trinisystemllc",
     site: "@trinisystemllc",
     images: [`${BASE_URL}/og-image.png`],
-  },
-  other: {
-    "fb:page_id": "Trinisystem",
-    "og:see_also": "https://www.facebook.com/Trinisystem/",
-    // LLM SEO — helps Bing Copilot, ChatGPT, Perplexity, Google AI Overview
-    "application-name": "Trini System LLC Tech Support",
-    "category": "Printer Repair, PC Support, GPS Update, Tech Support",
-    "coverage": "Nationwide USA",
-    "rating": "4.9 stars — 47 Google reviews",
-    "reply-to": "trinisystemllc@gmail.com",
-    // Bing-specific
-    "geo.region": "US-NY",
-    "geo.placename": "Corona, Queens, New York",
-    "geo.position": "40.7459;-73.8618",
-    "ICBM": "40.7459, -73.8618",
   },
   icons: {
     icon: [
@@ -184,36 +150,6 @@ const localBusinessSchema = {
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "TriniCleaner PC Optimizer (Free)", "@id": `${BASE_URL}/products` } },
     ],
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "47",
-    "bestRating": "5",
-    "worstRating": "1",
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Corey Hawkins" },
-      "datePublished": "2024-08-15",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "James was incredibly patient and made everything easy. My HP DeskJet was offline for weeks and they fixed it in 20 minutes. Absolutely the best tech support experience I've ever had.",
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Leslie Park" },
-      "datePublished": "2024-07-22",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "Very helpful in finding and resolving my Canon PIXMA B200 error. Quick, simple, and effective. I was ready to buy a new printer — they saved me $200!",
-    },
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "Mark Starrett" },
-      "datePublished": "2024-06-10",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": "They went above and beyond to get my Garmin GPS updated correctly. Professional, reliable, and MUCH cheaper than Best Buy.",
-    },
-  ],
   "sameAs": [
     "https://share.google/1mtrJVk8Ya0PkjG76",
     "https://sites.google.com/view/trinisystemllc/Technical-Support-USA",
@@ -233,14 +169,6 @@ const webSiteSchema = {
   "url": BASE_URL,
   "publisher": { "@id": `${BASE_URL}/#business` },
   "inLanguage": ["en-US", "es-US"],
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": `${BASE_URL}/printer-support?q={search_term_string}`,
-    },
-    "query-input": "required name=search_term_string",
-  },
 };
 
 // Organization schema — Bing Copilot and AI assistants use this to identify entities
@@ -268,24 +196,6 @@ const organizationSchema = {
   "sameAs": localBusinessSchema.sameAs,
 };
 
-// Speakable schema — flags content for Google Assistant / Bing voice answers
-// Helps with "Hey Google, find a printer repair near me" voice queries
-const speakableSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": `${BASE_URL}/#speakable`,
-  "url": BASE_URL,
-  "name": "Trini System LLC — Printer & PC Repair",
-  "speakable": {
-    "@type": "SpeakableSpecification",
-    "cssSelector": ["h1", "h2", ".speakable-summary", ".faq-answer", ".step-description"],
-    "xpath": [
-      "/html/head/title",
-      "/html/head/meta[@name='description']/@content",
-    ],
-  },
-};
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" dir="ltr" data-theme="dark" suppressHydrationWarning className={inter.variable}>
@@ -296,13 +206,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('trini-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
           }}
         />
-        {/* Preconnect to speed up any remaining third-party origins */}
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        {/* DNS prefetch for analytics — non-blocking */}
-        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        <link rel="dns-prefetch" href="https://www.google-analytics.com" />
-        {/* Viewport meta for performance */}
-        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         {/* JSON-LD Schemas */}
         <script
           type="application/ld+json"
@@ -315,10 +218,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }}
         />
 
         {/* Google Tag Manager — deferred to lazyOnload (fires after page is idle, doesn't block LCP) */}
@@ -343,15 +242,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
-
-        <CustomCursor />
         <ScrollRevealProvider />
         <ScrollUI />
         <a href="#main" className="skip-link">Skip to main content</a>
         <Navbar />
         <main id="main" className="min-h-screen">{children}</main>
         <Footer />
-        <DeferredFloating />
+        {/* Every "#chat" link opens Tidio; falls back to /contact if it is blocked */}
+        <Script id="open-chat" strategy="afterInteractive">{`
+          window.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$="#chat"]');if(!a)return;e.preventDefault();e.stopPropagation();
+          if(window.tidioChatApi){window.tidioChatApi.open();return;}
+          var t=setTimeout(function(){location.href='/contact'},5000);
+          document.addEventListener('tidioChat-ready',function(){clearTimeout(t);window.tidioChatApi.open()},{once:true});},true);
+        `}</Script>
+        <Script src="https://code.tidio.co/3zbersj35tmzw3k5amu8wfhotnazgupv.js" strategy="lazyOnload" />
       </body>
     </html>
   );
