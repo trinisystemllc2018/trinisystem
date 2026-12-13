@@ -39,8 +39,6 @@ const nextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
-          // Preconnect hints for faster font loading
-          { key: "Link", value: "<https://fonts.gstatic.com>; rel=preconnect; crossorigin" },
         ],
       },
       {
@@ -66,6 +64,8 @@ const nextConfig = {
 
   async redirects() {
     return [
+      { source: "/book", destination: "/contact", permanent: true },
+      { source: "/sitemap-static.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/index", destination: "/", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/home", destination: "/", permanent: true },
