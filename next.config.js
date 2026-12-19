@@ -65,6 +65,8 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/book", destination: "/contact", permanent: true },
+      { source: "/downloads", destination: "/computer-help", permanent: false },
+      { source: "/products", destination: "/computer-help", permanent: false },
       { source: "/sitemap-static.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/index", destination: "/", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },
