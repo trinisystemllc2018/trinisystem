@@ -39,6 +39,7 @@ const footerSections = [
     title: "Common Fixes",
     links: [
       { label: "HP Printer Offline Fix",       href: "/hp-printer-offline" },
+      { label: "Printer Offline After New Router", href: "/printer-offline-new-router" },
       { label: "Printer Won't Print Fix",      href: "/printer-wont-print" },
       { label: "Windows 11 Slow Fix",          href: "/windows-11-slow-fix" },
       { label: "Canon B200 Error Fix",         href: "/error-code/canon/b200" },
