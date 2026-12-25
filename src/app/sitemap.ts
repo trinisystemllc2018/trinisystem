@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/canon-printer-repair`, changeFrequency: "weekly",  priority: 0.95 },
     { url: `${BASE}/brother-printer-repair`, changeFrequency: "weekly",  priority: 0.95 }, // NEW
     { url: `${BASE}/hp-printer-offline`, changeFrequency: "weekly",  priority: 0.96 }, // NEW
+    { url: `${BASE}/printer-offline-new-router`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/printer-wont-print`, changeFrequency: "weekly",  priority: 0.96 }, // NEW
     { url: `${BASE}/windows-11-slow-fix`, changeFrequency: "weekly",  priority: 0.92 }, // NEW
     { url: `${BASE}/printer-repair-near-me`, changeFrequency: "weekly",  priority: 0.98 },
